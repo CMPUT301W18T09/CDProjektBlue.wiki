@@ -12,7 +12,6 @@
 
 <br>
 
-Note: US 02.02.01 is absorbed by other use cases (AddTask, AssignTask, DeleteTask, CompleteTask)
 | **Use Case Name**        | **ChangeTaskStatus** |
 |:---|:---|
 | **Participating Actors** | Task Requester, Task Provider |
