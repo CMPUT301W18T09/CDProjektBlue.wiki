@@ -1,6 +1,6 @@
 ### Task Basics
 
-| **Use Case Name**        | **AddTask** |
+| **Use Case Name**        | **ViewTaskDetails** |
 | :-------------: |:-------------:|
 | **Participating Actors** | --- |
 | **Goal** | --- |
