@@ -7,8 +7,5 @@
 | **Trigger** | Task Requester or Task Provider chooses view task option |
 | **Precondition** | Task Requester or Task Provider know which task they wish to view |
 | **Postcondtion** | On success, task details are displayed |
-| **Basic Flow 1** | --- |
-| 2 | --- |
-|---:| :---|
+| **Basic Flow 1** | System displays details for chosen task |
 | **Exceptions 1** | --- |
-| **2** | --- |
