@@ -1,8 +1,8 @@
 ### Task Details
 
-| **Use Case Name**        | **AddTask** |
+| **Use Case Name**        | **ViewTaskDetails** |
 | :------------- |:------------|
-| **Participating Actors** | --- |
+| **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | --- |
 | **Trigger** | --- |
 | **Precondition** | --- |
