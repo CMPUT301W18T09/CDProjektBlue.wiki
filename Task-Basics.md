@@ -1,4 +1,4 @@
 ### Task Basics
 
-| **Tables**        | **Are**           | **Cool**  |
+| Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
