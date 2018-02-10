@@ -20,5 +20,5 @@ Note: US 02.02.01 is absorbed by other use cases (AddTask, AssignTask, DeleteTas
 | **Trigger** | Task requester requests task, assigns task to Task Provider, confirms task complete, or Task provider bids on task. |
 | **Precondition** | Task requester has created a task and Task Provider has bid on or complete the task |
 | **Postcondtion** | Task status changes to one of requested, bidded, assigned, or done |
-| **Basic Flow** |  |
+| **Basic Flow** | --- |
 | **Exceptions** | --- |
