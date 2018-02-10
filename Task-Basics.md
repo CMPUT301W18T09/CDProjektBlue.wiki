@@ -1,7 +1,7 @@
 ### Task Basics
 
 | **Use Case Name**        | **AddTask** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | --- |
 | **Goal** | --- |
 | **Trigger** | --- |
