@@ -3,10 +3,10 @@
 | **Use Case Name**        | **ViewTaskDetails** |
 | :------------- |:------------|
 | **Participating Actors** | Task Requester, Task Provider |
-| **Goal** | --- |
-| **Trigger** | --- |
-| **Precondition** | --- |
-| **Postcondtion** | --- |
+| **Goal** | View all details for a given task |
+| **Trigger** | Task Requester or Task Provider chooses view task option |
+| **Precondition** | Task Requester or Task Provider know which task they wish to view |
+| **Postcondtion** | On success, task details are displayed |
 | **Basic Flow 1** | --- |
 | 2 | --- |
 |---:| :---|
