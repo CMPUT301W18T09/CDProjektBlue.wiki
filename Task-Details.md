@@ -1,6 +1,7 @@
 ### Task Details
 
 | **Use Case Name**        | **ViewTaskDetails** |
+|:---|:---|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | View all details for a given task |
 | **Trigger** | Task Requester or Task Provider chooses view task option |
