@@ -21,5 +21,6 @@
 | **Postcondtion** | Task status changes to one of requested, bidded, assigned, or done |
 | **Basic Flow** | --- |
 | **Exceptions** | --- |
+<br>
 Note: US 02.02.01 is absorbed by other use cases (AddTask, AssignTask, DeleteTask, CompleteTask)
 
