@@ -9,3 +9,15 @@
 | **Postcondtion** | On success, task details are displayed |
 | **Basic Flow** | System displays details for chosen task |
 | **Exceptions** | --- |
+
+<br>
+
+| **Use Case Name**        | **ChangeTaskStatus** |
+|:---|:---|
+| **Participating Actors** | Task Requester, Task Provider |
+| **Goal** | Change task status to one of: requested, bidded, assigned, or done |
+| **Trigger** | Task requester requests task, assigns task to Task Provider, confirms task complete, or Task provider bids on task. |
+| **Precondition** |  |
+| **Postcondtion** |  |
+| **Basic Flow** |  |
+| **Exceptions** | --- |
