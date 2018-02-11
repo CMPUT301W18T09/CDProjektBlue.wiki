@@ -1,13 +1,53 @@
-### Task Basics
+| **Use Case Name**        | **AddTask** |
+| ------------- |:-------------:|
+| **Participating Actors** | Task requestor |
+| **Goal** | Task requestor adds a task to their list of tasks |
+| **Trigger** | Task requestor chooses the Add Task option |
+| **Precondition** | Task requestor has task in mind to add |
+| **Postcondtion** | Task is added to the list of tasks for task requestor |
+| **Basic Flow 1** | System prompts task requestor for a task title and description (starting bid?) |
+| **2** | Task requestor submits title and description |
+| **3** | System sets status of task to requested |
+| **Exceptions 1** | No title is provided for the task |
+|  **1.1** | System displays an error |
+| **1.2** | System returns to step 2 |
 
-| **Use Case Name**        | **ViewTaskDetails** |
-| :-------------: |:-------------:|
-| **Participating Actors** | --- |
-| **Goal** | --- |
-| **Trigger** | --- |
-| **Precondition** | --- |
-| **Postcondtion** | --- |
-| **Basic Flow 1** | --- |
-| 2 | --- |
+<br>
+
+| **Use Case Name**        | **ViewTaskList** |
+| ------------- |:-------------:|
+| **Participating Actors** | Task requestor |
+| **Goal** | Task requestor views a list of all of their tasks |
+| **Trigger** | Task requestor chooses the view list option |
+| **Precondition** | Task requestor has a list of tasks |
+| **Postcondtion** | List of tasks is shown to task requestor |
+| **Basic Flow 1** | System shows the list of all tasks that belong to the task requestor |
 | **Exceptions 1** | --- |
-| **2** | --- |
+
+<br>
+
+| **Use Case Name**        | **EditTaskDetails** |
+| ------------- |:-------------:|
+| **Participating Actors** | Task Requestor |
+| **Goal** | Task requestor edits their title or description of their task |
+| **Trigger** | Task requestor chooses the edit detail option of a task |
+| **Precondition** | Task requestor must know what task they want to edit and what details to change |
+| **Postcondtion** | The task details are updated |
+| **Basic Flow 1** | Task requestor is presented with the existing details of the task |
+| **2** | Task requestor can edit any of the details |
+| **3** | System updates the task with the new details |
+| **Exceptions 1** | Task requestor edits title to be blank |
+| **1.2** | System returns an error and returns to step 1 |
+| **2** |
+
+<br>
+
+| **Use Case Name**        | **DeleteTask** |
+| ------------- |:-------------:|
+| **Participating Actors** | Task requestor |
+| **Goal** | Task requestor deletes one of their tasks |
+| **Trigger** | Task requestor chooses to delete a task |
+| **Precondition** | The task must exist |
+| **Postcondtion** | The task ceases to exist |
+| **Basic Flow 1** | Task requestor selects task to delete |
+| **Exceptions 1** | --- |
