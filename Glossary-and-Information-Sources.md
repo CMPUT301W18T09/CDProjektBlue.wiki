@@ -1,16 +1,16 @@
 ## Application Domain Terminology
-[Task (Product Management)](https://en.wikipedia.org/wiki/Task_(project_management))
-[Bid/Bidding](https://en.wikipedia.org/wiki/Bidding)
+[Task (Product Management)](https://en.wikipedia.org/wiki/Task_(project_management))<br>
+[Bid/Bidding](https://en.wikipedia.org/wiki/Bidding)<br>
 
-Informational References:
+Informational References:<br>
 **ADD SOMETHING HERE**
 
 ## Competing products
 
-Below is a list of similar or competing products, of which are presented as either web or mobile applications:
-[TaskRabbit](https://www.taskrabbit.com/)
-[Airtasker](https://www.airtasker.com/)
-[laborme](http://labormeapp.com/)
+Similar or competing products (web or mobile applications):<br>
+[TaskRabbit](https://www.taskrabbit.com/)<br>
+[Airtasker](https://www.airtasker.com/)<br>
+[laborme](http://labormeapp.com/)<br>
 
 ## Licensing
 
