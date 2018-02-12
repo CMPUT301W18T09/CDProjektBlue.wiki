@@ -74,3 +74,20 @@ UC 05.05 (US 05.05.01)
 | **Exception 1** | If the chosen task has no bids|
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested tasks display |
+
+<br>
+UC 05.06 (US 05.06.01)
+
+| **Use Case Name**        | **AcceptBid** |
+| :---: | :---:|
+| **Participating Actors** | Task Requester, Task Provider |
+| **Goal** | Accept a bid for a given task |
+| **Trigger** | Task requester chooses assign task option |
+| **Precondition** | Task Requester has at least one task with status bidded |
+| **Postcondition** | Task status is set to assigned, and no other bids exist on that task |
+| **Basic Flow 1** | System changes task status to assigned |
+| 2 | Task Provider is notified of task assignment |
+| 3 | System clears all other bids on the given task |
+| **Exception 2** | If the Task Provider no longer exists as a user |
+| 1.1 | System displays an error |
+| 1.2 | System returns to requested task bids display |
