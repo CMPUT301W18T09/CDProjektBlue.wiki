@@ -1,4 +1,4 @@
-##Task Basics
+## Task Basics
 
 #US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
