@@ -20,7 +20,7 @@ UC 05.01 (US 05.01.01)
 <br>
 UC 05.02 (US 05.02.01)
 
-| **Use Case Name**        | **ViewProvidedTaskBids** |
+| **Use Case Name**        | **ViewProviderBiddedTasks** |
 | :---: | :---:|
 | **Participating Actors** | Task Provider |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Provider |
@@ -48,7 +48,7 @@ UC 05.03 (US 05.03.01)
 <br>
 UC 05.04 (US 05.04.01)
 
-| **Use Case Name**        | **ViewRequestedTaskBids** |
+| **Use Case Name**        | **ViewRequesterBiddedTasks** |
 | :---: | :---:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Requester |
@@ -60,3 +60,16 @@ UC 05.04 (US 05.04.01)
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested tasks display |
 
+<br>
+UC 05.05 (US 05.05.01)
+| **Use Case Name**        | **ViewRequestedTaskBids** |
+| :---: | :---:|
+| **Participating Actors** | Task Requester |
+| **Goal** | A list of bids for a given task are displayed |
+| **Trigger** | Task requester chooses view bids option for a specific task |
+| **Precondition** | Task Requester has at least one task requested |
+| **Postcondition** | On success, the bids for a given task are displayed |
+| **Basic Flow 1** | System displays bids for a chosen task requested by a Task Requester |
+| **Exception 1** | If the chosen task has no bids|
+| 1.1 | System displays an error |
+| 1.2 | System returns to requested tasks display |
