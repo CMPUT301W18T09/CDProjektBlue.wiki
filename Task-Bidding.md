@@ -62,6 +62,7 @@ UC 05.04 (US 05.04.01)
 
 <br>
 UC 05.05 (US 05.05.01)
+
 | **Use Case Name**        | **ViewRequestedTaskBids** |
 | :---: | :---:|
 | **Participating Actors** | Task Requester |
