@@ -1,6 +1,7 @@
 ### Task Bidding
 
 UC 05.01 (US 05.01.01)
+
 | **Use Case Name**        | **BidOnTask** |
 |:---|:---|
 | **Participating Actors** | Task Provider |
@@ -17,6 +18,7 @@ UC 05.01 (US 05.01.01)
 
 <br>
 UC 05.02 (US 05.02.01)
+
 | **Use Case Name**        | **ViewProvidedTaskBids** |
 |:---|:---|
 | **Participating Actors** | Task Provider |
@@ -43,6 +45,7 @@ UC 05.03 (US 05.03.01)
 
 <br>
 UC 05.04 (US 05.04.01)
+
 | **Use Case Name**        | **ViewRequestedTaskBids** |
 |:---|:---|
 | **Participating Actors** | Task Requester |
