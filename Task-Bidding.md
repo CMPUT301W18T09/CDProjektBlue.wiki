@@ -1,6 +1,7 @@
 ### Task Bidding
 
 UC 05.01 (US 05.01.01)
+
 | :---: | :---:|
 | **Use Case Name**        | **BidOnTask** |
 | **Participating Actors** | Task Provider |
