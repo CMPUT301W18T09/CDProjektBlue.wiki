@@ -1,9 +1,10 @@
 ### Task Bidding
 
+<br>
 UC 05.01 (US 05.01.01)
 
-| :---: | :---:|
 | **Use Case Name**        | **BidOnTask** |
+| :---: | :---:|
 | **Participating Actors** | Task Provider |
 | **Goal** | Make a monetary bid on a given task |
 | **Trigger** | Task Provider chooses make bid option |
