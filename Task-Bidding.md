@@ -1,0 +1,57 @@
+### Task Bidding
+
+UC 05.01 (US 05.01.01)
+| **Use Case Name**        | **BidOnTask** |
+|:---|:---|
+| **Participating Actors** | Task Provider |
+| **Goal** | Make a monetary bid on a given task |
+| **Trigger** | Task Provider chooses make bid option |
+| **Precondition** | Task has status requested or bidded |
+| **Postcondition** | On success, Task Providers bid is shown in a given tasks list of bids |
+| **Basic Flow 1** | System displays details for a given task |
+| 2 | Task Provider enters a monetary bid value and details of their offering |
+| 3 | System records the bid information and updates the bids for the given task |
+| **Exception 2** | If the monetary value is negative |
+| 2.1 | System displays an error |
+| 2.2 | System returns to step 1 |
+
+<br>
+UC 05.02 (US 05.02.01)
+| **Use Case Name**        | **ViewProvidedTaskBids** |
+|:---|:---|
+| **Participating Actors** | Task Provider |
+| **Goal** | A list of tasks with status bidded are shown that belong to the Task Provider |
+| **Trigger** | Task Provider chooses the view my bids option |
+| **Precondition** | There exists at least one task that has been bid on by the Task Provider with status bidded |
+| **Postcondition** | On success, all tasks bid on by the Task Provider with status bidded are shown |
+| **Basic Flow 1** | System displays the tasks that have been bid on by the given Task Provider  |
+| **Exception 1** | If the Task Provider has not made any bids |
+| 1.1 | System displays an error |
+| 1.2 | System displays an empty result list |
+
+<br>
+UC 05.03 (US 05.03.01)
+| **Use Case Name**        | **TaskBidNotification** |
+|:---|:---|
+| **Participating Actors** | Task Requester, Task Provider |
+| **Goal** | A notification appears to the Task Requester detailing that one of their requested tasks has been bid on |
+| **Trigger** | A Task Provider has bid on a task requested by a Task Requester |
+| **Precondition** | Task Requester has at least one task that has requested or bidded status |
+| **Postcondition** | Task Requester's number of notifications increased by one |
+| **Basic Flow 1** | System receives bid information from Task Provider |
+| 2 | Corresponding Task Requester receives notification of which task has been bid on |
+
+<br>
+UC 05.04 (US 05.04.01)
+| **Use Case Name**        | **ViewRequestedTaskBids** |
+|:---|:---|
+| **Participating Actors** | Task Requester |
+| **Goal** | A list of tasks with status bidded are shown that belong to the Task Requester |
+| **Trigger** | Task Requester filters requested tasks list by bidded option |
+| **Precondition** | Task Requester has at least one task requested |
+| **Postcondition** | On success, all tasks requested by the Task Requester with status bidded are shown |
+| **Basic Flow 1** | System displays tasks that have been requested by the Task Requester with status bidded |
+| **Exception 1** | If the Task Requester has no tasks with status bidded |
+| 1.1 | System displays an error |
+| 1.2 | System returns to requested tasks display |
+
