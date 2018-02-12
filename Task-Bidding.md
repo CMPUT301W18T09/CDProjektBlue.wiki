@@ -1,7 +1,7 @@
 ### Task Bidding
 
 UC 05.01 (US 05.01.01)
-
+| :---: | :---:|
 | **Use Case Name**        | **BidOnTask** |
 | **Participating Actors** | Task Provider |
 | **Goal** | Make a monetary bid on a given task |
@@ -19,6 +19,7 @@ UC 05.01 (US 05.01.01)
 UC 05.02 (US 05.02.01)
 
 | **Use Case Name**        | **ViewProvidedTaskBids** |
+| :---: | :---:|
 | **Participating Actors** | Task Provider |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Provider |
 | **Trigger** | Task Provider chooses the view my bids option |
@@ -33,6 +34,7 @@ UC 05.02 (US 05.02.01)
 UC 05.03 (US 05.03.01)
 
 | **Use Case Name**        | **TaskBidNotification** |
+| :---: | :---:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | A notification appears to the Task Requester detailing that one of their requested tasks has been bid on |
 | **Trigger** | A Task Provider has bid on a task requested by a Task Requester |
@@ -45,6 +47,7 @@ UC 05.03 (US 05.03.01)
 UC 05.04 (US 05.04.01)
 
 | **Use Case Name**        | **ViewRequestedTaskBids** |
+| :---: | :---:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Requester |
 | **Trigger** | Task Requester filters requested tasks list by bidded option |
