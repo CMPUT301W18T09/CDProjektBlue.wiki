@@ -1,18 +1,18 @@
 ### Task Bidding
 
 <br>
-UC 05.01 (US 05.01.01)
+UC 05.01 (US 05.01.01, US 05.03.01)
 
 | **Use Case Name**        | **BidOnTask** |
 | :---: | :---:|
-| **Participating Actors** | Task Provider |
+| **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Make a monetary bid on a given task |
 | **Trigger** | Task Provider chooses make bid option |
 | **Precondition** | Task has status requested or bidded |
 | **Postcondition** | On success, Task Providers bid is shown in a given tasks list of bids |
 | **Basic Flow 1** | System displays details for a given task |
 | 2 | Task Provider enters a monetary bid value and details of their offering |
-| 3 | System records the bid information and updates the bids for the given task |
+| 3 | System records the bid information and notifies the corresponding Task Requester |
 | **Exception 2** | If the monetary value is negative |
 | 2.1 | System displays an error |
 | 2.2 | System returns to step 1 |
@@ -91,3 +91,17 @@ UC 05.06 (US 05.06.01)
 | **Exception 2** | If the Task Provider no longer exists as a user |
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested task bids display |
+
+<br>
+UC 05.07 (US 05.07.01)
+
+| **Use Case Name**        | **AcceptBid** |
+| :---: | :---:|
+| **Participating Actors** | Task Requester |
+| **Goal** | A given bid is removed from the list of bids for a given task |
+| **Trigger** | Task Requester chooses decline bid option |
+| **Precondition** | Task Requester has at least one task with status bidded |
+| **Postcondition** | On success, the declined bid no longer exists in the bids list for the given task |
+| **Basic Flow 1** | System displays bids to Task Requester for given task |
+| 2 | Task Requester declines a given bid |
+| 3 | System removes bid from list of bids for the given task |
