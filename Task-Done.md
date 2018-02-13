@@ -10,6 +10,7 @@
 | **Basic Flow 1** | System changes status of task from 'assigned' to 'done' |
 | **Exceptions 1** | Task status is not 'assigned' |
 | **1.1** | System displays an error |
+| **Related Artifacts** | US 07.01.01 |
 
 <br>
 
@@ -24,3 +25,4 @@
 | **2** | System changes the status to 'requested' |
 | **Exceptions 1** | Task status is not 'assigned' |
 | **1.1** | System displays an error |
+| **Related Artifacts** | US 07.02.01 |
