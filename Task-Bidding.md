@@ -1,7 +1,7 @@
 ### Task Bidding
 
 <br>
-UC 05.01 (US 05.01.01, US 05.03.01)
+UC 05.01 
 
 | **Use Case Name**        | **BidOnTask** |
 | :---: | :---:|
@@ -16,9 +16,10 @@ UC 05.01 (US 05.01.01, US 05.03.01)
 | **Exception 2** | If the monetary value is negative |
 | 2.1 | System displays an error |
 | 2.2 | System returns to step 1 |
+| **Related Articles** | US 05.01.01, US 05.03.01 |
 
 <br>
-UC 05.02 (US 05.02.01)
+UC 05.02 
 
 | **Use Case Name**        | **ViewProviderBiddedTasks** |
 | :---: | :---:|
@@ -31,9 +32,10 @@ UC 05.02 (US 05.02.01)
 | **Exception 1** | If the Task Provider has not made any bids |
 | 1.1 | System displays an error |
 | 1.2 | System displays an empty result list |
+| **Related Articles** | US 05.02.01 |
 
 <br>
-UC 05.03 (US 05.03.01)
+UC 05.03
 
 | **Use Case Name**        | **TaskBidNotification** |
 | :---: | :---:|
@@ -44,9 +46,10 @@ UC 05.03 (US 05.03.01)
 | **Postcondition** | Task Requester's number of notifications increased by one |
 | **Basic Flow 1** | System receives bid information from Task Provider |
 | 2 | Corresponding Task Requester receives notification of which task has been bid on |
+| **Related Articles** | US 05.03.01 |
 
 <br>
-UC 05.04 (US 05.04.01)
+UC 05.04 
 
 | **Use Case Name**        | **ViewRequesterBiddedTasks** |
 | :---: | :---:|
@@ -59,9 +62,10 @@ UC 05.04 (US 05.04.01)
 | **Exception 1** | If the Task Requester has no tasks with status bidded |
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested tasks display |
+| **Related Articles** | US 05.04.01 |
 
 <br>
-UC 05.05 (US 05.05.01)
+UC 05.05 
 
 | **Use Case Name**        | **ViewRequestedTaskBids** |
 | :---: | :---:|
@@ -74,9 +78,10 @@ UC 05.05 (US 05.05.01)
 | **Exception 1** | If the chosen task has no bids|
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested tasks display |
+| **Related Articles** | US 05.05.01 |
 
 <br>
-UC 05.06 (US 05.06.01)
+UC 05.06 
 
 | **Use Case Name**        | **AcceptBid** |
 | :---: | :---:|
@@ -91,9 +96,10 @@ UC 05.06 (US 05.06.01)
 | **Exception 2** | If the Task Provider no longer exists as a user |
 | 1.1 | System displays an error |
 | 1.2 | System returns to requested task bids display |
+| **Related Articles** | US 05.06.01 |
 
 <br>
-UC 05.07 (US 05.07.01)
+UC 05.07
 
 | **Use Case Name**        | **AcceptBid** |
 | :---: | :---:|
@@ -105,3 +111,4 @@ UC 05.07 (US 05.07.01)
 | **Basic Flow 1** | System displays bids to Task Requester for given task |
 | 2 | Task Requester declines a given bid |
 | 3 | System removes bid from list of bids for the given task |
+| **Related Articles** | US 05.07.01 |
