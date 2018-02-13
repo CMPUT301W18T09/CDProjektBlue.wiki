@@ -2,14 +2,11 @@
 
 | **Use Case Name**        | **StoreTasksLocally** |
 | ------------- |:-------------:|
-| **Participating Actors** | Task Requestor, Task Provider |
+| **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Store tasks locally when not able to be stored remotely |
-| **Trigger** | User edits, adds or deletes a task |
+| **Trigger** | Task Requester or Task Provider edits, adds or deletes a task |
 | **Precondition** | Remote server is unavailable |
 | **Postcondtion** | Changes to be made are stored locally to be stored remotely later |
-| **Basic Flow 1** | User attempts to create, edit or delete a task |
-| **2** | System is unable to reach remote server |
-| **3** | System stores changes to a local file |
-| **Exceptions 1** | --- |
-| **2** | --- |
+| **Basic Flow 1** | System is unable to reach remote server |
+| **2** | System stores changes to a local file |
 | **Related Artifacts** | US 08.01.01 |
