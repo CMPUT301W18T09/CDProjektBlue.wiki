@@ -21,14 +21,12 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | 1.1 | Display message |
 | 1.2 | Prompt user to re-enter location |
 
-| **Use Case Name**        | **SpecifyTaskLocation** |
+| **Use Case Name**        | **ViewTaskLocation** |
 | :-------------: |:-------------:|
-| **Participating Actors** | Task Requester |
-| **Goal** | Set location of task on a map |
-| **Trigger** | Task Requester adds new task |
-| **Precondition** | User knows where the task is located|
-| **Postcondtion** | On success, geo location is added to the task |
-| **Basic Flow 1** | System prompts Task Requester to specify location address |
-| **Exceptions 1** | If location doesn't exist |
-| 1.1 | Display message |
-| 1.2 | Prompt user to re-enter location |
+| **Participating Actors** | Task Requester, Task Provider|
+| **Goal** | View a task location on a map |
+| **Trigger** | Task Requester or Task Provider selects map view on task |
+| **Precondition** | Selected has a location |
+| **Postcondtion** | On success, task location is shown on map |
+| **Basic Flow 1** | System shows map view with task location |
+
