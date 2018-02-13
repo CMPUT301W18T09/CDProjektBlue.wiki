@@ -1,8 +1,8 @@
 ### Task Details
 
 | **Use Case Number** | UC 02.01 |
-| **Use Case Name**        | **ViewTaskDetails** |
 |:---|:---|
+| **Use Case Name**        | **ViewTaskDetails** |
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | View all details for a given task |
 | **Trigger** | Task Requester or Task Provider chooses view task option |
@@ -15,8 +15,8 @@
 <br>
 
 | **Use Case Number** | UC 02.02 |
-| **Use Case Name**        | **ChangeTaskStatus** |
 |:---|:---|
+| **Use Case Name**        | **ChangeTaskStatus** |
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Change task status to one of: requested, bidded, assigned, or done |
 | **Trigger** | A task is created, bid on, assigned, or completed |
