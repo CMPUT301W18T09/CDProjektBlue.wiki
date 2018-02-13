@@ -1,5 +1,6 @@
 ### Task Details
 
+| **Use Case Number** | UC 02.01 |
 | **Use Case Name**        | **ViewTaskDetails** |
 |:---|:---|
 | **Participating Actors** | Task Requester, Task Provider |
@@ -13,6 +14,7 @@
 
 <br>
 
+| **Use Case Number** | UC 02.02 |
 | **Use Case Name**        | **ChangeTaskStatus** |
 |:---|:---|
 | **Participating Actors** | Task Requester, Task Provider |
