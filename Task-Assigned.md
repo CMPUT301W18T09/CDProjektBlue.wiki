@@ -9,6 +9,7 @@
 | **Postcondtion** | A list of assigned tasks is displayed to the task provider including task requestor username, title, status and accept bid |
 | **Basic Flow 1** | System shows a list of assigned tasks to the task provider with its details |
 | **Exceptions 1** | --- |
+| **Related Artifacts** | US 06.01.01 |
 
 <br>
 
@@ -21,3 +22,4 @@
 | **Postcondtion** | A list of assigned tasks is displayed to the task requestors including task provider username, title, status, and accepted bid |
 | **Basic Flow 1** | System shows a list of assigned tasks to the task requestor with its details |
 | **Exceptions 1** | --- |
+| **Related Artifacts** | US 06.02.01 |
