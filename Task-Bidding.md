@@ -100,10 +100,8 @@ UC 05.07
 | :---: | :---:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A given bid is removed from the list of bids for a given task |
-| **Trigger** | Task Requester chooses decline bid option |
+| **Trigger** | Task Requester selects bid they want to decline |
 | **Precondition** | Task Requester has at least one task with status bidded |
 | **Postcondition** | On success, the declined bid no longer exists in the bids list for the given task |
-| **Basic Flow 1** | System displays bids to Task Requester for given task |
-| 2 | Task Requester declines a given bid |
-| 3 | System removes bid from list of bids for the given task |
+| **Basic Flow 1** | System removes bid from list of bids for the given task |
 | **Related Articles** | US 05.07.01 |
