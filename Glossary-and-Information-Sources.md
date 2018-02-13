@@ -3,11 +3,15 @@
 
 **Bid**: Bidding is an offer (often competitive) to set a price by an individual or business for a product or service or a demand that something be done. Bidding is used to determine the cost or value of something. (2)
 
-**Task Provider**:
+**Task Provider**: An individual (person) who provides a Task to a Task Requester.
 
-**Task Requester**:
+**Task Requester**: An individual (person) who receives the services outlined by a Task from a Task Provider.
 
-**Task Status**: 
+**Task Status**: The current state of a Task proposed by a Task Requester.
+* Requested: a Task has been proposed and is awaiting a Bid by a Task Provider
+* Bidded: a task has one or more bids placed on it by a Task Provider
+* Assigned: a task has been assigned to one of the Task Providers who bit on it
+* Done: a task has been assigned and subsequently completed by a Task Provider
 
 ## Informational References:<br>
 1. Task (https://en.wikipedia.org/wiki/Task_(project_management))<br>
