@@ -20,4 +20,4 @@
 | **Precondition** | Task Requester request list has been filtered by assigned tasks |
 | **Postcondtion** | The given Task status is set to 'requested' |
 | **Basic Flow 1** | System changes the status to 'requested' |
-| **Related Artifacts** | US 02.02.01,US 07.02.01 |
+| **Related Artifacts** | US 02.02.01, US 07.02.01 |
