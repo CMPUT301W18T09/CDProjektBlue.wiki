@@ -1,9 +1,11 @@
 ## Application Domain Terminology
-[Task (Product Management)](https://en.wikipedia.org/wiki/Task_(project_management))<br>
-[Bid/Bidding](https://en.wikipedia.org/wiki/Bidding)<br>
+Task - In project management, a task is an activity that needs to be accomplished within a defined period of time or by a deadline to work towards work-related goals. (1)
+
+Bid - Bidding is an offer (often competitive) to set a price by an individual or business for a product or service or a demand that something be done.[1] Bidding is used to determine the cost or value of something. (2)
 
 ## Informational References:<br>
-**ADD SOMETHING HERE**
+1. [Task (Product Management)](https://en.wikipedia.org/wiki/Task_(project_management))<br>
+2. [Bid/Bidding](https://en.wikipedia.org/wiki/Bidding)<br>
 
 ## Competing products
 
@@ -27,4 +29,3 @@ Similar or competing products (web or mobile applications):<br>
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-
