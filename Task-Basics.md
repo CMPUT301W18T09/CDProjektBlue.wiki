@@ -2,7 +2,7 @@
 
 | **Use Case Name**        | **AddTask** |
 | ------------- |:-------------:|
-| **Participating Actors** | Task requestor |
+| **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
 | **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
 | **Precondition** | Task requestor has task in mind to add |
@@ -15,39 +15,43 @@
 | **2.1** | System displays an error message |
 | **2.2** | System returns to step 2 |
 | **Exception 3** | If the photograph exceeds the maximum size |
-| **3.1** | System displays error message |
-| **3.2** | System returns to step 1 |
+| 3.1 | System displays error message |
+| 3.2 | System returns to step 1 |
 | **Related Artifacts** | US 01.01.01, US 09.01.01, US 09.03.01 |
 
 <br>
 
 | **Use Case Name**        | **ViewTaskList** |
 | ------------- |:-------------:|
-| **Participating Actors** | Task requestor |
-| **Goal** | Task requestor views a list of all of their tasks |
-| **Trigger** | Task requestor chooses the view list option |
-| **Precondition** | Task requestor has a list of tasks |
+| **Participating Actors** | Task requester |
+| **Goal** | Task requester views a list of all of their requested tasks |
+| **Trigger** | Task requester chooses the My Requests option |
+| **Precondition** | Task Requester wants to view their requested tasks |
 | **Postcondtion** | List of tasks is shown to task requestor |
-| **Basic Flow 1** | System shows the list of all tasks that belong to the task requestor |
-| **Exceptions 1** | --- |
+| **Basic Flow 1** | System shows the list of all tasks that belong to the task requester |
+| **Exception 1** | If no tasks have been requested |
+| 1.1 | System displays message |
 | **Related Artifacts** | US 01.02.01 |
 
 <br>
 
 | **Use Case Name**        | **EditTaskDetails** |
 | ------------- |:-------------:|
-| **Participating Actors** | Task Requestor |
-| **Goal** | Task requestor edits their title or description of their task |
-| **Trigger** | Task requestor chooses the edit detail option of a task |
+| **Participating Actors** | Task Requester |
+| **Goal** | Task Requester edits their title or description of their task |
+| **Trigger** | Task Requester selects an existing requested task  |
 | **Precondition** | Task requestor must know what task they want to edit and what details to change |
 | **Postcondtion** | The task details are updated |
-| **Basic Flow 1** | Task requestor is presented with the existing details of the task |
-| **2** | Task requestor can edit any of the details |
+| **Basic Flow 1** | Task Requester is presented with the existing details of the task |
+| **2** | Task Requester edits any of the details or photographs|
 | **3** | System updates the task with the new details |
-| **Exceptions 1** | Task requestor edits title to be blank |
-| **1.2** | System returns an error and returns to step 1 |
-| **2** |
-| **Related Artifacts** | US 01.03.01 |
+| **Exceptions 2.1** | If any details are blank excluding photographs |
+| 2.1.1 | System displays error message |
+| 2.1.2 | System returns to step 2 |
+| **Exception 2.2** | If the photograph exceeds the maximum size |
+| 2.2.1 | System displays error message |
+| 2.2.2 | System returns to step 2 |
+| **Related Artifacts** | US 01.03.01, US 09.01.01 |
 
 <br>
 
