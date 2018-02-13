@@ -3,9 +3,15 @@
 
 **Bid**: Bidding is an offer (often competitive) to set a price by an individual or business for a product or service or a demand that something be done. Bidding is used to determine the cost or value of something. (2)
 
+**Task Provider**:
+
+**Task Requester**:
+
+**Task Status**: 
+
 ## Informational References:<br>
-1. [Task (Product Management)](https://en.wikipedia.org/wiki/Task_(project_management))<br>
-2. [Bid/Bidding](https://en.wikipedia.org/wiki/Bidding)<br>
+1. Task (https://en.wikipedia.org/wiki/Task_(project_management))<br>
+2. Bid/Bidding (https://en.wikipedia.org/wiki/Bidding)<br>
 
 ## Competing products
 
