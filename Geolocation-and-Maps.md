@@ -16,10 +16,19 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Trigger** | Task Requester adds new task |
 | **Precondition** | User knows where the task is located|
 | **Postcondtion** | On success, geo location is added to the task |
-| **Basic Flow 1** | System prompts task provider to enter
-keywords |
-| 2 | Task provider submits keywords |
-| 3 | System lists matching tasks |
-| **Exceptions 1** | If no tasks match keywords |
-| 1.1 | Display "No matches" |
-| 1.2 | Prompt user to enter keywords |
+| **Basic Flow 1** | System prompts Task Requester to specify location address |
+| **Exceptions 1** | If location doesn't exist |
+| 1.1 | Display message |
+| 1.2 | Prompt user to re-enter location |
+
+| **Use Case Name**        | **SpecifyTaskLocation** |
+| :-------------: |:-------------:|
+| **Participating Actors** | Task Requester |
+| **Goal** | Set location of task on a map |
+| **Trigger** | Task Requester adds new task |
+| **Precondition** | User knows where the task is located|
+| **Postcondtion** | On success, geo location is added to the task |
+| **Basic Flow 1** | System prompts Task Requester to specify location address |
+| **Exceptions 1** | If location doesn't exist |
+| 1.1 | Display message |
+| 1.2 | Prompt user to re-enter location |
