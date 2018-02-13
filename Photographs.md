@@ -4,23 +4,22 @@
 |:---|:---|
 | **Participating Actors** | Task Requester |
 | **Goal** | Task requester adds one or more photographs to a task |
-| **Trigger** | Task Requester chooses add task photograph option |
+| **Trigger** | Task Requester chooses add photograph option |
 | **Precondition** | Task Requester has a photograph they wish to add to the task |
 | **Postcondition** | A photograph is added to the task |
-| **Basic Flow 1** | System prompts user to add photograph(s) |
-| 2 | Task Requester adds photograph(s) to be included with task  |
-| 3 | System adds chosen photographs to task  |
-| **Exception 2** | If the photograph cannot be loaded |
+| **Basic Flow 1** | Task Requester adds photograph(s) to be included with task  |
+| 2 | System adds chosen photographs to task  |
+| **Exception 2** | If the photograph exceeds the maximum size |
 | 2.1 | System displays an error message |
 | 2.2 | System returns to step 1 |
-| **Related Articles** | US 09.01.01  |
+| **Related Articles** | US 09.01.01, US 09.03.01  |
 
 <br>
 
 | **Use Case Name**        | **ViewTaskPhotograph** |
 |:---|:---|
 | **Participating Actors** | Task Requester, Task Provider |
-| **Goal** | A particular photograph for a task is viewable |
+| **Goal** | A list of photographs for a task is viewable |
 | **Trigger** | Task Requester or Task Provider chooses view photograph option |
 | **Precondition** | The task has at least one photograph to be viewed |
 | **Postcondition** | A photograph is displayed |
