@@ -40,18 +40,18 @@
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester edits their title or description of their task |
 | **Trigger** | Task Requester selects an existing requested task  |
-| **Precondition** | Task requestor must know what task they want to edit and what details to change |
+| **Precondition** | Task requester must know what task they want to edit and what details to change |
 | **Postcondtion** | The task details are updated |
 | **Basic Flow 1** | Task Requester is presented with the existing details of the task |
 | **2** | Task Requester edits any of the details or photographs|
 | **3** | System updates the task with the new details |
-| **Exceptions 2.1** | If any details are blank excluding photographs |
+| **Exceptions 2.1** | If any required details are blank (excludes photograph and geolocation) |
 | 2.1.1 | System displays error message |
 | 2.1.2 | System returns to step 2 |
 | **Exception 2.2** | If the photograph exceeds the maximum size |
 | 2.2.1 | System displays error message |
 | 2.2.2 | System returns to step 2 |
-| **Related Artifacts** | US 01.03.01, US 09.01.01, US 09.03.01 |
+| **Related Artifacts** | US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01  |
 
 <br>
 
@@ -59,7 +59,7 @@
 | ------------- |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester deletes one of their tasks |
-| **Trigger** | Task requestor chooses the delete task option from edit task window |
+| **Trigger** | Task Requester chooses the delete task option from edit task window |
 | **Precondition** | The task must exist |
 | **Postcondtion** | The task no longer exists |
 | **Basic Flow 1** | System removes task |
