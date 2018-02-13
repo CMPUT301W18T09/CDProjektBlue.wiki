@@ -17,7 +17,7 @@
 | **Exception 3** | If the photograph exceeds the maximum size |
 | 3.1 | System displays error message |
 | 3.2 | System returns to step 1 |
-| **Related Artifacts** | US 01.01.01, US 09.01.01, US 09.03.01 |
+| **Related Artifacts** | US 01.01.01, US 02.02.01, US 09.01.01, US 09.03.01 |
 
 <br>
 
