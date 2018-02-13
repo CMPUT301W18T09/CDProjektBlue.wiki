@@ -3,17 +3,21 @@
 | **Use Case Name**        | **AddTask** |
 | ------------- |:-------------:|
 | **Participating Actors** | Task requestor |
-| **Goal** | Task requestor adds a task to their list of tasks |
-| **Trigger** | Task requestor chooses the Add Task option |
+| **Goal** | Task Requestor adds a task to their list of tasks |
+| **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
 | **Precondition** | Task requestor has task in mind to add |
 | **Postcondtion** | Task is added to the list of tasks for task requestor |
-| **Basic Flow 1** | System prompts task requestor for a task title and description (starting bid?) |
-| **2** | Task requestor submits title and description |
-| **3** | System sets status of task to requested |
-| **Exceptions 1** | No title is provided for the task |
-|  **1.1** | System displays an error |
-| **1.2** | System returns to step 2 |
-| **Related Artifacts** | US 01.01.01 |
+| **Basic Flow 1** | System prompts task requestor for a task title, description and photograph(s) (starting bid?) |
+| **2** | Task requestor submits title, description,, and photograph(s) |
+| **3** | System checks size of photograph if it was provided |
+| **4** | System sets status of task to requested |
+| **Exception 2** | If details are missing from the task |
+| **2.1** | System displays an error message |
+| **2.2** | System returns to step 2 |
+| **Exception 3** | If the photograph exceeds the maximum size |
+| **3.1** | System displays error message |
+| **3.2** | System returns to step 1 |
+| **Related Artifacts** | US 01.01.01, US 09.01.01, US 09.03.01 |
 
 <br>
 
