@@ -1,15 +1,21 @@
 ### Geolocation and Maps
-(ignore below. just template that I copied from other page)
-US 04.01.01
-US 04.02.01
+US 10.01.01
+As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
-| **Use Case Name**        | **SearchTasks** |
+US 10.02.01
+As a task requester or provider, I want to view any geo location for a task, on a map.
+
+US 10.03.01
+As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
+
+
+| **Use Case Name**        | **SpecifyTaskLocation** |
 | :-------------: |:-------------:|
-| **Participating Actors** | Task provider |
-| **Goal** | Search all tasks with status of requested or bidded with keywords and show task requester's username, title, status, and (if applicable) lowest bid |
-| **Trigger** | User choose searchTask option |
-| **Precondition** | User knows what keywords they want to look up|
-| **Postcondtion** | On success, tasks that with the requirements (proper status and keywords) are displayed |
+| **Participating Actors** | Task Requester |
+| **Goal** | Set location of task on a map |
+| **Trigger** | Task Requester adds new task |
+| **Precondition** | User knows where the task is located|
+| **Postcondtion** | On success, geo location is added to the task |
 | **Basic Flow 1** | System prompts task provider to enter
 keywords |
 | 2 | Task provider submits keywords |
