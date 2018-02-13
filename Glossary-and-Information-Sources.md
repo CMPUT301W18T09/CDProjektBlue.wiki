@@ -16,9 +16,9 @@
 ## Competing products
 
 Similar or competing products (web or mobile applications):<br>
-TaskRabbit(https://www.taskrabbit.com/)<br>
-Airtasker(https://www.airtasker.com/)<br>
-laborme(http://labormeapp.com/)<br>
+TaskRabbit (https://www.taskrabbit.com/)<br>
+Airtasker (https://www.airtasker.com/)<br>
+laborme (http://labormeapp.com/)<br>
 
 ## Licensing
 
