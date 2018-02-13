@@ -30,3 +30,11 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Postcondtion** | On success, task location is shown on map |
 | **Basic Flow 1** | System shows map view with task location |
 
+| **Use Case Name**        | **RecentTaskMapView** |
+| :-------------: |:-------------:|
+| **Participating Actors** | Task Provider |
+| **Goal** | See all requested or bidded tasks within 5km of them on a map |
+| **Trigger** | Task Provider filters recent listings and selects map view |
+| **Precondition** | System knows Task Provider's location|
+| **Postcondtion** | On success, geo location of tasks that are 5km away from Task Provider shown on map |
+| **Basic Flow 1** | System shows all applicable tasks on map |
