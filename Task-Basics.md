@@ -51,17 +51,16 @@
 | **Exception 2.2** | If the photograph exceeds the maximum size |
 | 2.2.1 | System displays error message |
 | 2.2.2 | System returns to step 2 |
-| **Related Artifacts** | US 01.03.01, US 09.01.01 |
+| **Related Artifacts** | US 01.03.01, US 09.01.01, US 09.03.01 |
 
 <br>
 
 | **Use Case Name**        | **DeleteTask** |
 | ------------- |:-------------:|
-| **Participating Actors** | Task requestor |
-| **Goal** | Task requestor deletes one of their tasks |
-| **Trigger** | Task requestor chooses to delete a task |
+| **Participating Actors** | Task Requester |
+| **Goal** | Task Requester deletes one of their tasks |
+| **Trigger** | Task requestor chooses the delete task option from edit task window |
 | **Precondition** | The task must exist |
-| **Postcondtion** | The task ceases to exist |
-| **Basic Flow 1** | Task requestor selects task to delete |
-| **Exceptions 1** | --- |
+| **Postcondtion** | The task no longer exists |
+| **Basic Flow 1** | System removes task |
 | **Related Artifacts** | US 01.04.01 |
