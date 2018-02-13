@@ -1,3 +1,5 @@
+### Task Basics
+
 | **Use Case Name**        | **AddTask** |
 | ------------- |:-------------:|
 | **Participating Actors** | Task requestor |
@@ -11,6 +13,7 @@
 | **Exceptions 1** | No title is provided for the task |
 |  **1.1** | System displays an error |
 | **1.2** | System returns to step 2 |
+| **Related Artifacts** | US 01.01.01 |
 
 <br>
 
@@ -23,6 +26,7 @@
 | **Postcondtion** | List of tasks is shown to task requestor |
 | **Basic Flow 1** | System shows the list of all tasks that belong to the task requestor |
 | **Exceptions 1** | --- |
+| **Related Artifacts** | US 01.02.01 |
 
 <br>
 
@@ -39,6 +43,7 @@
 | **Exceptions 1** | Task requestor edits title to be blank |
 | **1.2** | System returns an error and returns to step 1 |
 | **2** |
+| **Related Artifacts** | US 01.03.01 |
 
 <br>
 
@@ -51,3 +56,4 @@
 | **Postcondtion** | The task ceases to exist |
 | **Basic Flow 1** | Task requestor selects task to delete |
 | **Exceptions 1** | --- |
+| **Related Artifacts** | US 01.04.01 |
