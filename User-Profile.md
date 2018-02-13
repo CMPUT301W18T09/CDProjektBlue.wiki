@@ -5,37 +5,33 @@ US 03.01.01
 
 | **Use Case Name**        | **MakeProfile** |
 | :-------------: |:-------------:|
-| **Participating Actors** | Task provider, task requester |
-| **Goal** | Make a profile with a username and contact info |
-| **Trigger** | User choose MakeNewProfile option |
+| **Participating Actors** | Task Provider, Task Requester |
+| **Goal** | Make a profile with a username and contact info (username, email, phone number, full name, password) |
+| **Trigger** | Task Provider, Task Requester choose Sign Up option |
 | **Precondition** | User doesn't have a profile |
 | **Postcondtion** | On success, user has a personalized profile |
-| **Basic Flow 1** | User opens app |
-| 2 | System prompts user to log in or make profile |
-| 3 | User chooses to make profile |
-| 4 | System prompts user to input username and contact info |
-| 5 | User chooses to save |
-| 6 | System saves profile |
-| 7 | Systems goes to homescreen |
-| **Exceptions 1** | If user name is already taken |
-| 1.1 | Display error |
-| 1.2 | Prompt user to enter different username |
+| **Basic Flow 1** | System prompts user to input contact info |
+| 2 | User enters details|
+| 3 | System saves profile |
+| 4 | Systems goes to homescreen |
+| **Exceptions 2** | If user name is already taken |
+| 2.1 | Display error |
+| 2.2 | Prompt user to enter different username |
 
 
 US 03.01.01
 
 | **Use Case Name**        | **EditProfile** |
 | :-------------: |:-------------:|
-| **Participating Actors** | Task provider, task requester |
-| **Goal** | Edit a profile with a username and contact info |
-| **Trigger** | User choose EditMyProfile option |
+| **Participating Actors** | Task Provider, Task Requester |
+| **Goal** | Edit your profile's contact info |
+| **Trigger** | User choose Account option from menu |
 | **Precondition** | User has a profile |
 | **Postcondtion** | On success, user changed their personalized profile |
-| **Basic Flow 1** | System prompts user to log in or make profile |
-| 2 | System shows user current username and contact info |
-| 3 | User changes text fields |
-| 4 | User chooses to save |
-| 5 | System saves profile |
+| **Basic Flow 1** | System prompts user to edit contact info (excluding username) |
+| 2 | System shows user current contact info |
+| 3 | User enters details |
+| 4 | System saves profile |
 | 6 | Systems goes to homescreen |
 | **Exceptions 1** | If user name is already taken |
 | 1.1 | Display error |
