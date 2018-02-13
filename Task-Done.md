@@ -8,7 +8,7 @@
 | **Precondition** | Task Requester request list has been filtered by assigned tasks |
 | **Postcondtion** | The given task status is set to 'done' |
 | **Basic Flow 1** | System changes status of task from 'assigned' to 'done' |
-| **Related Artifacts** | US 07.01.01 |
+| **Related Artifacts** | US 02.02.01, US 07.01.01 |
 
 <br>
 
@@ -20,4 +20,4 @@
 | **Precondition** | Task Requester request list has been filtered by assigned tasks |
 | **Postcondtion** | The given Task status is set to 'requested' |
 | **Basic Flow 1** | System changes the status to 'requested' |
-| **Related Artifacts** | US 07.02.01 |
+| **Related Artifacts** | US 02.02.01,US 07.02.01 |
