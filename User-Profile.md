@@ -14,9 +14,13 @@ US 03.01.01
 | 2 | User enters details|
 | 3 | System saves profile |
 | 4 | Systems goes to homescreen |
-| **Exceptions 2** | If user name is already taken |
-| 2.1 | Display error |
-| 2.2 | Prompt user to enter different username |
+| **Exceptions 2.1** | If user name is already taken |
+| 2.1.1 | Display error |
+| 2.1.2 | Prompt user to enter different username |
+| **Exceptions 2.2** | If any contact info is left blank |
+| 2.2.1 | System shows error message |
+| 2.2.2 | System goes back to step 2 |
+
 
 
 US 03.01.01
@@ -25,28 +29,24 @@ US 03.01.01
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Edit your profile's contact info |
-| **Trigger** | User choose Account option from menu |
-| **Precondition** | User has a profile |
+| **Trigger** | Task Provider, Task Requester choose Account option from menu |
+| **Precondition** | Task Provider, Task Requester has a profile |
 | **Postcondtion** | On success, user changed their personalized profile |
-| **Basic Flow 1** | System prompts user to edit contact info (excluding username) |
-| 2 | System shows user current contact info |
+| **Basic Flow 1** | System prompts user to edit existing contact info (excluding username) |
 | 3 | User enters details |
 | 4 | System saves profile |
-| 6 | Systems goes to homescreen |
-| **Exceptions 1** | If user name is already taken |
-| 1.1 | Display error |
-| 1.2 | Prompt user to enter different username |
+| **Exceptions 2.1** | If any contact info is left blank |
+| 2.1.1 | System shows error message |
+| 2.1.2 | System goes back to step 2 |
 
-US 03.01.01
+US 03.01.03
 
-| **Use Case Name**        | **SeeProfile** |
+| **Use Case Name**        | **ViewProfile** |
 | :-------------: |:-------------:|
-| **Participating Actors** | Task provider, task requester |
-| **Goal** | See a different user's profile |
-| **Trigger** | User choose a username (which all are is clickable) |
+| **Participating Actors** | Task Provider, Task Requester |
+| **Goal** | See a Task Provider or Task Requester's profile |
+| **Trigger** | Task Provider or Task Requester choose a username |
 | **Precondition** | Username is on shown on screen |
-| **Postcondtion** | On success, user see selected user's profile |
-| **Basic Flow 1** | Selected user's profile shown |
-| 2 | User chooses to exit |
-| 3 | System goes to previous state |
+| **Postcondtion** | On success, Task Provider or Task Requester see selected Task Provider or Task Requester's profile |
+| **Basic Flow 1** | Selected Task Provider or Task Requester's profile shown |
 | **Exceptions 1** | ---|
