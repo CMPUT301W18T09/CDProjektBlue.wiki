@@ -10,7 +10,7 @@ Welcome to the CDProjektBlue wiki!
 
 3. [Release Planning]() can be viewed here(need internal link)
 
-4. [Glossary and Informational Resources]()
+4. [Glossary and Information Resources](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Glossary-and-Information-Sources)
 
 
 ### Part 3
