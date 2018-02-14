@@ -1,8 +1,5 @@
 ### Searching
 
-US 04.01.01
-US 04.02.01
-
 | **Use Case Name**        | **SearchTasks** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task provider |
@@ -14,5 +11,6 @@ US 04.02.01
 | 2 | Task provider submits keywords |
 | 3 | System lists tasks that include proper status and keywords, with task requester username, title, status, and lowest bid so far displayed|
 | **Exceptions 1** | If no tasks match keywords |
-| 1.1 | System display error message |
+| 1.1 | System displays error message |
 | 1.2 | System prompts user to enter different keywords |
+| **Related Artifacts** | US 04.01.01, US 04.02.01 |
