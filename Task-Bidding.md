@@ -15,7 +15,7 @@ UC 05.01
 | 1.1.1 | System displays an error |
 | **Exception 1.2** | If the monetary bid value is empty |
 | 1.2.1 | System displays an error message |
-| **Related Articles** | US 05.01.01, US 05.03.01 |
+| **Related Artifacts** | US 05.01.01, US 05.03.01 |
 
 <br>
 UC 05.02 
@@ -32,7 +32,7 @@ UC 05.02
 | 3 | System displays task details for the chosen task including username, title, status, lowest bid, and the Task Providers bid |
 | **Exception 1** | If the Task Provider has not made any bids |
 | 1.1 | System displays an empty result list |
-| **Related Articles** | US 05.02.01 |
+| **Related Artifacts** | US 05.02.01 |
 
 <br>
 UC 05.03
@@ -46,7 +46,7 @@ UC 05.03
 | **Postcondition** | Task Requester receives email notification of bid |
 | **Basic Flow 1** | System receives bid information from Task Provider |
 | 2 | Corresponding Task Requester receives email notification of which task has been bid on |
-| **Related Articles** | US 05.03.01 |
+| **Related Artifacts** | US 05.03.01 |
 
 <br>
 UC 05.04 
@@ -61,7 +61,7 @@ UC 05.04
 | **Basic Flow 1** | System displays tasks that have been requested by the Task Requester with status bidded |
 | **Exception 1** | If the Task Requester has no tasks with status bidded |
 | 1.1 | System displays empty result list |
-| **Related Articles** | US 05.04.01 |
+| **Related Artifacts** | US 05.04.01 |
 
 <br>
 UC 05.05 
@@ -76,7 +76,7 @@ UC 05.05
 | **Basic Flow 1** | System displays bids for a chosen task requested by the Task Requester, and information for each bid including username and comment |
 | **Exception 1** | If the chosen task has no bids|
 | 1.1 | System displays an empty result list |
-| **Related Articles** | US 05.05.01 |
+| **Related Artifacts** | US 05.05.01 |
 
 <br>
 UC 05.06 
@@ -91,7 +91,7 @@ UC 05.06
 | **Basic Flow 1** | System changes task status to assigned |
 | 2 | Task Provider is notified of task assignment |
 | 3 | System clears all other bids on the given task |
-| **Related Articles** | US 05.06.01 |
+| **Related Artifacts** | US 05.06.01 |
 
 <br>
 UC 05.07
@@ -104,4 +104,4 @@ UC 05.07
 | **Precondition** | Task Requester has at least one task with status bidded |
 | **Postcondition** | On success, the declined bid no longer exists in the bids list for the given task |
 | **Basic Flow 1** | System removes bid from list of bids for the given task |
-| **Related Articles** | US 05.07.01 |
+| **Related Artifacts** | US 05.07.01 |
