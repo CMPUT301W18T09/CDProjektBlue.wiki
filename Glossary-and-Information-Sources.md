@@ -16,6 +16,7 @@
 ## Informational References:<br>
 1. Task (https://en.wikipedia.org/wiki/Task_(project_management))<br>
 2. Bid/Bidding (https://en.wikipedia.org/wiki/Bidding)<br>
+3. Application Specific User Stories (https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories)<br>
 
 ## Competing products
 
