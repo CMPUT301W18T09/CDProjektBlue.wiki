@@ -1,1 +1,16 @@
 Welcome to the CDProjektBlue wiki!
+
+# Project Components
+
+### Part 2
+
+1. **Requirement Specifications** can be viewed on a user story category basis. For example, you can view user stories and use cases for task basics under the Task Basics page in this wiki.
+
+2. [User Interface] and [Storyboard]
+
+3. [Release Planning]() can be viewed here(need internal link)
+
+4. [Glossary and Informational Resources]()
+
+
+### Part 3
