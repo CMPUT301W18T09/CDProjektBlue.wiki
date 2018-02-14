@@ -8,7 +8,7 @@ Welcome to the CDProjektBlue wiki!
 
 2. [User Interface](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Interface) and [Storyboard](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/UI-Storyboard)
 
-3. [Release Planning](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Release-Plan) can be viewed here(need internal link)
+3. [Release Planning](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Release-Plan)
 
 4. [Glossary and Information Resources](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Glossary-and-Information-Sources)
 
