@@ -12,7 +12,7 @@
 | **Exception 2** | If the photograph exceeds the maximum size |
 | 2.1 | System displays an error message |
 | 2.2 | System returns to step 1 |
-| **Related Articles** | US 09.01.01, US 09.03.01  |
+| **Related Artifacts** | US 09.01.01, US 09.03.01  |
 
 <br>
 
@@ -24,7 +24,7 @@
 | **Precondition** | The task has at least one photograph to be viewed |
 | **Postcondition** | A photograph is displayed |
 | **Basic Flow 1** | System displays the chosen photograph for a particular task |
-| **Related Articles** | US 09.02.01  |
+| **Related Artifacts** | US 09.02.01  |
 
 <br>
 
@@ -38,4 +38,4 @@
 | **Basic Flow 1** | System examines size of photograph |
 | **Exception 1** | If the photograph is 65536 bytes or larger |
 | 1.1 | System displays error message |
-| **Related Articles** | US 09.03.01  |
+| **Related Artifacts** | US 09.03.01  |
