@@ -18,9 +18,8 @@
 2. Bid/Bidding (https://en.wikipedia.org/wiki/Bidding)<br>
 3. Application Specific User Stories (https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories)<br>
 
-## Competing products
+## Similar or Competing products
 
-Similar or competing products (web or mobile applications):<br>
 TaskRabbit (https://www.taskrabbit.com/)<br>
 Airtasker (https://www.airtasker.com/)<br>
 laborme (http://labormeapp.com/)<br>
