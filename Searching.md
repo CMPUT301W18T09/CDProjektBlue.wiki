@@ -7,12 +7,12 @@ US 04.02.01
 | :-------------: |:-------------:|
 | **Participating Actors** | Task provider |
 | **Goal** | Search all tasks with status of requested or bidded with keywords and show task requester's username, title, status, and (if applicable) lowest bid |
-| **Trigger** | User choose Search option |
-| **Precondition** | User knows what keywords they want to look up|
+| **Trigger** | Task Provider choose Search option |
+| **Precondition** | Task Provider knows what keywords they want to look up|
 | **Postcondtion** | On success, tasks with the requirements (proper status and keywords) are displayed |
 | **Basic Flow 1** | System prompts task provider to enter keywords |
 | 2 | Task provider submits keywords |
 | 3 | System lists tasks that include proper status and keywords, with task requester username, title, status, and lowest bid so far displayed|
 | **Exceptions 1** | If no tasks match keywords |
-| 1.1 | Display "No matches" |
-| 1.2 | Prompt user to enter different keywords |
+| 1.1 | System display error message |
+| 1.2 | System prompts user to enter different keywords |
