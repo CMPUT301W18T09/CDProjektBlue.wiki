@@ -18,8 +18,9 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Postcondtion** | On success, geo location is added to the task |
 | **Basic Flow 1** | System prompts Task Requester to specify location address |
 | **Exceptions 1** | If location doesn't exist |
-| 1.1 | Display message |
-| 1.2 | Prompt user to re-enter location |
+| 1.1 | System displays error message |
+| 1.2 | System prompts Task Requester to re-enter location |
+| **Related Artifacts** | US 10.01.01 |
 
 | **Use Case Name**        | **ViewTaskLocation** |
 | :-------------: |:-------------:|
@@ -29,6 +30,7 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Precondition** | Selected has a location |
 | **Postcondtion** | On success, task location is shown on map |
 | **Basic Flow 1** | System shows map view with task location |
+| **Related Artifacts** | US 10.02.01 |
 
 | **Use Case Name**        | **RecentTaskMapView** |
 | :-------------: |:-------------:|
@@ -38,3 +40,4 @@ As a task provider, I want to see a map of all tasks (that have locations), with
 | **Precondition** | System knows Task Provider's location|
 | **Postcondtion** | On success, geo location of tasks that are 5km away from Task Provider shown on map |
 | **Basic Flow 1** | System shows all applicable tasks on map |
+| **Related Artifacts** | US 10.03.01 |
