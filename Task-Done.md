@@ -1,7 +1,7 @@
 ### Task Done
 
 | **Use Case Name**        | **SetTaskDone** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Change a task status from 'assigned' to 'done' |
 | **Trigger** | Task Requester selects Completed option for a given task |
@@ -13,7 +13,7 @@
 <br>
 
 | **Use Case Name**        | **RepostTask** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Change the status of an 'assigned' task to 'requested' |
 | **Trigger** | Task requestor selects repost option for a given task |
