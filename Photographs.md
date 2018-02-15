@@ -1,7 +1,7 @@
 ### Photographs
 
 | **Use Case Name**        | **AddTaskPhotograph** |
-|:---|:---|
+|:---:|:---:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Task requester adds one or more photographs to a task |
 | **Trigger** | Task Requester chooses add photograph option |
