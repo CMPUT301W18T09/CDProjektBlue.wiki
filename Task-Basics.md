@@ -7,7 +7,7 @@
 | **Goal** | Task Requestor adds a task to their list of tasks |
 | **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
 | **Precondition** | Task requestor has task in mind to add |
-| **Postcondtion** | Task is added to the list of tasks for task requestor |
+| **Postcondtion** | Task is added to the list of tasks for task requester |
 | **Basic Flow 1** | System prompts task requestor for a task title, description and photograph(s) (starting bid?) |
 | **2** | Task requestor submits title, description, optional photograph(s), and optional geolocation |
 | **3** | System checks size of photograph if it was provided |
