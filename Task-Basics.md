@@ -1,7 +1,7 @@
 ### Task Basics
 
 | **Use Case Number** | **UC 01.01** |
-| ------------- |:-------------:|
+| :------------- |:-------------|
 | **Use Case Name**        | **AddTask** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
@@ -23,7 +23,7 @@
 <br>
 
 | **Use Case Number** | **UC 01.02** |
-| ------------- |:-------------:|
+| :------------- |:-------------|
 | **Use Case Name**        | **ViewTaskList** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task requester views a list of all of their requested tasks |
@@ -59,7 +59,7 @@
 <br>
 
 | **Use Case Number** | **UC 01.04** |
-| ------------- |:-------------:|
+| :------------- |:-------------|
 | **Use Case Name**        | **DeleteTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester deletes one of their tasks |
