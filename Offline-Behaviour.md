@@ -1,7 +1,7 @@
 ### Offline Behaviour
 
 | **Use Case Name**        | **StoreTasksLocally** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Store tasks locally when not able to be stored remotely |
 | **Trigger** | Task Requester or Task Provider edits, adds or deletes a task |
