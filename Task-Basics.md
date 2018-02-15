@@ -13,12 +13,45 @@
 | **3** | System checks size of photograph if it was provided |
 | **4** | System sets status of task to requested |
 | **Exception 2.1** | If required details are missing from the task |
-| **2.1.1** | System displays an error message |
-| **2.1.2** | System returns to step 2 |
+| 2.1.1 | System displays an error message |
+| 2.1.2 | System returns to step 2 |
+| **Exception 2.2** | If title is greater than 30 characters in length |
+| 2.2.1 | System displays an error message |
+| 2.2.2 | System returns to step 2 |
+| **Exception 2.3** | If the description is greater than 300 characters in length |
+| 2.3.1 | System displays an error message |
+| 2.3.2 | System returns to step 2 |
 | **Exception 3** | If the photograph exceeds the maximum size |
 | 3.1 | System displays error message |
 | 3.2 | System returns to step 1 |
-| **Related Artifacts** | US 01.01.01, US 02.02.01, US 09.01.01, US 09.03.01, US 10.01.01  |
+| **Related Artifacts** | US 01.01.01, US 01.01.02, US 01.01.03 US 02.02.01, US 09.01.01, US 09.03.01, US 10.01.01  |
+
+<br>
+
+
+| **Use Case Number** | **UC 01.02** |
+| :------------- |:-------------|
+| **Use Case Name**        | **AssertTaskTitleLength** |
+| **Participating Actors** | Task Requester |
+| **Goal** | Task title at most 30 characters |
+| **Trigger** | Task is added |
+| **Precondition** | Added task has title greater than 30 characters in length |
+| **Postcondtion** | Task requester is notified of constraint |
+| **Basic Flow 1** | System displays error message |
+| **Related Artifacts** | US 01.01.02 |
+
+<br>
+
+| **Use Case Number** | **UC 01.02** |
+| :------------- |:-------------|
+| **Use Case Name**        | **AssertTaskDescriptionLength** |
+| **Participating Actors** | Task Requester |
+| **Goal** | Task description is at most 300 characters |
+| **Trigger** | Task is added |
+| **Precondition** | Added task has description of greater than 300 characters in length |
+| **Postcondtion** | Task requester is notified of constraint |
+| **Basic Flow 1** | System displays error message  |
+| **Related Artifacts** | US 01.01.03 |
 
 <br>
 
@@ -54,7 +87,13 @@
 | **Exception 2.2** | If the photograph exceeds the maximum size |
 | 2.2.1 | System displays error message |
 | 2.2.2 | System returns to step 2 |
-| **Related Artifacts** | US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01  |
+| **Exception 2.3** | If title is greater than 30 characters in length |
+| 2.3.1 | System displays an error message |
+| 2.3.2 | System returns to step 2 |
+| **Exception 2.4** | If the description is greater than 300 characters in length |
+| 2.4.1 | System displays an error message |
+| 2.4.2 | System returns to step 2 |
+| **Related Artifacts** | US 01.01.02, US 01.01.03, US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01  |
 
 <br>
 
