@@ -1,7 +1,8 @@
 ### Task Basics
 
-| **Use Case Name**        | **AddTask** |
+| **Use Case Number** | **UC 01.01** |
 | ------------- |:-------------:|
+| **Use Case Name**        | **AddTask** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
 | **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
@@ -21,8 +22,9 @@
 
 <br>
 
-| **Use Case Name**        | **ViewTaskList** |
+| **Use Case Number** | **UC 01.02** |
 | ------------- |:-------------:|
+| **Use Case Name**        | **ViewTaskList** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task requester views a list of all of their requested tasks |
 | **Trigger** | Task requester chooses the My Requests option |
@@ -35,8 +37,9 @@
 
 <br>
 
-| **Use Case Name**        | **EditTask** |
+| **Use Case Number** | **UC 01.03** |
 | ------------- |:-------------:|
+| **Use Case Name**        | **EditTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester edits their title or description of their task |
 | **Trigger** | Task Requester selects an existing requested task  |
@@ -55,8 +58,9 @@
 
 <br>
 
-| **Use Case Name**        | **DeleteTask** |
+| **Use Case Number** | **UC 01.04** |
 | ------------- |:-------------:|
+| **Use Case Name**        | **DeleteTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester deletes one of their tasks |
 | **Trigger** | Task Requester chooses the delete task option from edit task window |
