@@ -1,7 +1,7 @@
 ### Task Assigned
 
 | **Use Case Name**        | **ViewProviderAssignedTaskList** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Provider |
 | **Goal** | A list of assigned tasks is shown to the Task Provider |
 | **Trigger** | Task Provider filters the My Bids list by Assigned Tasks  |
@@ -15,7 +15,7 @@
 <br>
 
 | **Use Case Name**        | **ViewRequesterAssignedTaskList** |
-| ------------- |:-------------:|
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Display a list of tasks requested by the Task Requester with status assigned |
 | **Trigger** | Task Requester filters the My Requests list by Assigned Tasks  |
