@@ -1,8 +1,10 @@
-__Release Plan__
+__Release Plan__ 
+
 ![](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true)
 <br>
 
 __Requirements__
+
 ![](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Requirements.png?raw=true)
 
 Work directly related to application implementation has been split into "modules". That is, the release plan refers directly to, and only to, code-dependent portions of the project. For the purpose of this release plan, components like code documentation or test cases are not included as we consider them principle to each module, and should not be an independent component of the release plan. 
