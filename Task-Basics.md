@@ -35,7 +35,7 @@
 
 <br>
 
-| **Use Case Name**        | **EditTaskDetails** |
+| **Use Case Name**        | **EditTask** |
 | ------------- |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester edits their title or description of their task |
