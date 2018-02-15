@@ -2,6 +2,7 @@
 
 | **Use Case Number** | **UC 01.01** |
 | **Use Case Name**        | **AddTask** |
+| :------------- |:-------------|
 | **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
 | **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
@@ -18,7 +19,6 @@
 | 3.1 | System displays error message |
 | 3.2 | System returns to step 1 |
 | **Related Artifacts** | US 01.01.01, US 02.02.01, US 09.01.01, US 09.03.01, US 10.01.01  |
-| :------------- |:-------------|
 
 <br>
 
