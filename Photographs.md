@@ -17,7 +17,7 @@
 <br>
 
 | **Use Case Name**        | **ViewTaskPhotograph** |
-|:---|:---|
+|:---:|:---:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | A list of photographs for a task is viewable |
 | **Trigger** | Task Requester or Task Provider chooses view photograph option |
@@ -29,7 +29,7 @@
 <br>
 
 | **Use Case Name**        | **AssertPhotographSize** |
-|:---|:---|
+|:---:|:---:|
 | **Participating Actors** | System |
 | **Goal** | Any photograph added is below 65536 bytes in size |
 | **Trigger** | A photograph is added to a task |
