@@ -38,7 +38,7 @@
 <br>
 
 | **Use Case Number** | **UC 01.03** |
-| ------------- |:-------------:|
+| :------------- |:-------------:|
 | **Use Case Name**        | **EditTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester edits their title or description of their task |
