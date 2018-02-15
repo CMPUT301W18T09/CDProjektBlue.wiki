@@ -1,7 +1,7 @@
 ### Task Basics
 
-| **Use Case Number** | **UC 01.01** |
 | :------------- |:-------------|
+| **Use Case Number** | **UC 01.01** |
 | **Use Case Name**        | **AddTask** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
