@@ -8,6 +8,8 @@
 | **Precondition** | Task Requester request list has been filtered by assigned tasks |
 | **Postcondtion** | The given task status is set to 'done' |
 | **Basic Flow 1** | System changes status of task from 'assigned' to 'done' |
+| **Exception 1** | System can not access task |
+| 1.1 | System reports error to task requester |
 | **Related Artifacts** | US 02.02.01, US 07.01.01 |
 
 ### RepostTask
@@ -20,4 +22,6 @@
 | **Precondition** | Task Requester request list has been filtered by assigned tasks |
 | **Postcondtion** | The given Task status is set to 'requested' |
 | **Basic Flow 1** | System changes the status to 'requested' |
+| **Exception 1** | System can not access task |
+| 1.1 | System reports error to task requester |
 | **Related Artifacts** | US 02.02.01, US 07.02.01 |
