@@ -8,6 +8,6 @@
 | **Precondition** | The given task exists |
 | **Postcondtion** | Task details are displayed |
 | **Basic Flow 1** | System displays details for chosen task |
+| **Exception 1** | System is unable to access task details |
+| 1.1 | System reports error to user |
 | **Related Articles** | US 02.01.01 |
-
-
