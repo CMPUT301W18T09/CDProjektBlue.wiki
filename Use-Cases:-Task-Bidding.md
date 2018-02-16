@@ -1,10 +1,7 @@
-### Task Bidding
+### BidOnTask
 
-<br>
-UC 05.01 
-
-| **Use Case Name**        | **BidOnTask** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.01.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Make a monetary bid on a given task |
 | **Trigger** | Task Provider chooses Make Bid option |
@@ -17,11 +14,10 @@ UC 05.01
 | 1.2.1 | System displays an error message |
 | **Related Artifacts** | US 05.01.01, US 05.03.01 |
 
-<br>
-UC 05.02 
+### ViewProviderBiddedTasks
 
-| **Use Case Name**        | **ViewProviderBiddedTasks** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.02.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Provider |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Provider |
 | **Trigger** | Task Provider chooses the My Bids option |
@@ -34,11 +30,10 @@ UC 05.02
 | 1.1 | System displays an empty result list |
 | **Related Artifacts** | US 05.02.01 |
 
-<br>
-UC 05.03
+### TaskBidNotification
 
-| **Use Case Name**        | **TaskBidNotification** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.03.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | An email notification is sent to the Task Requester detailing that one of their requested tasks has been bid on |
 | **Trigger** | A Task Provider has bid on a task requested by the Task Requester |
@@ -48,11 +43,10 @@ UC 05.03
 | 2 | Corresponding Task Requester receives email notification of which task has been bid on |
 | **Related Artifacts** | US 05.03.01 |
 
-<br>
-UC 05.04 
+### ViewRequesterBiddedTasks 
 
-| **Use Case Name**        | **ViewRequesterBiddedTasks** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.04.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A list of tasks with status bidded are shown that belong to the Task Requester |
 | **Trigger** | Task Requester filters requested tasks list by bidded option |
@@ -63,11 +57,10 @@ UC 05.04
 | 1.1 | System displays empty result list |
 | **Related Artifacts** | US 05.04.01 |
 
-<br>
-UC 05.05 
+### ViewRequestedTaskBids
 
-| **Use Case Name**        | **ViewRequestedTaskBids** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.05.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A list of bids for a given task are displayed |
 | **Trigger** | Task requester selects a task to view bids made on it |
@@ -78,11 +71,10 @@ UC 05.05
 | 1.1 | System displays an empty result list |
 | **Related Artifacts** | US 05.05.01 |
 
-<br>
-UC 05.06 
+### AcceptBid
 
-| **Use Case Name**        | **AcceptBid** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.06.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Accept a bid for a given task |
 | **Trigger** | Task requester selects the bid they want to accept |
@@ -93,11 +85,10 @@ UC 05.06
 | 3 | System clears all other bids on the given task |
 | **Related Artifacts** | US 05.06.01 |
 
-<br>
-UC 05.07
+### DeclineBid
 
-| **Use Case Name**        | **DeclineBid** |
-| :---: | :---:|
+| **Use Case Number** | **UC 05.07.01** |
+| :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | A given bid is removed from the list of bids for a given task |
 | **Trigger** | Task Requester selects bid they want to decline |
