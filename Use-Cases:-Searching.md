@@ -1,6 +1,6 @@
-### Searching
+### SearchTasks
 
-| **Use Case Name**        | **SearchTasks** |
+| **Use Case Number** | **UC 04.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task provider |
 | **Goal** | Search all tasks with status of requested or bidded with keywords and show task requester's username, title, status, and (if applicable) lowest bid |
