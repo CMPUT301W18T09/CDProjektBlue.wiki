@@ -1,6 +1,6 @@
-### Task Assigned
+### ViewProviderAssignedTaskList
 
-| **Use Case Name**        | **ViewProviderAssignedTaskList** |
+| **Use Case Number** | **UC 06.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Provider |
 | **Goal** | A list of assigned tasks is shown to the Task Provider |
@@ -12,9 +12,9 @@
 | 1.1 | System displays an empty result list |
 | **Related Artifacts** | US 06.01.01 |
 
-<br>
+### ViewRequesterAssignedTaskList
 
-| **Use Case Name**        | **ViewRequesterAssignedTaskList** |
+| **Use Case Number** | **UC 06.02.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Display a list of tasks requested by the Task Requester with status assigned |
