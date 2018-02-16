@@ -5,6 +5,7 @@ Each sprint has a number of modules to be completed. Modules that take two sprin
 
 An image of the release plan has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
 
+
 ### Requirements
 
 | **Use Case Category** | **Use Case Number** | **Use Case Name** |
@@ -37,9 +38,11 @@ An image of the release plan has been provided [here](https://github.com/CMPUT30
 
 An image of the requirements has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Requirements.png?raw=true) for your convenience.
 
+
 ### About the Release Plan
 
 Work directly related to application implementation has been split into "modules". That is, the release plan refers directly to, and only to, code-dependent portions of the project. For the purpose of this release plan, components like code documentation or test cases are not included as we consider them principle to each module, and should not be an independent component of the release plan. 
+
 
 ### Mapping to Requirements
 
@@ -48,6 +51,7 @@ The release plan highlights each module, some with respect to application requir
 ### Sprints
 
 Each module has been assigned to a sprint. In two cases there is a module that has been allocated across two sprints. In these situations, at the end of the first sprint the module resides in, there will be a review due to the perceived size of the module. The review is necessary to assert correctness of the implementation. The following (second) sprint will be for any revisions that must be made. Notably, all sprints end on Thursdays on account of the entire team being available to demo their work to both each other and the TA.
+
 
 ### Module Prioritization
 
