@@ -10,8 +10,9 @@
 | **Basic Flow 1** | System asks Task Requester if they want to use a photo from the gallery or take a new photo from camera |
 | 2 | Task Requester selects a photo from gallery or takes photo with camera |
 | 3 | System adds chosen photograph to task  |
-| **Exceptions** 1 | User decides they no longer want to add a photo |
-| 1.1 | System returns to previous screen |
+| **Exceptions** 1 | Task Requester decides they no longer want to add a photo |
+| 1.1 | Task Requester selects cancel |
+| 1.2 | System returns to previous screen |
 | 2 | If the photograph exceeds the maximum size |
 | 2.1 | System displays an error message |
 | 2.2 | System returns to step 2 |
