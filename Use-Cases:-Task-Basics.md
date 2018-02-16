@@ -1,8 +1,7 @@
-### Task Basics
+### AddTask
 
-| **Use Case Number** | **UC 01.01** |
+| **Use Case Number** | **UC 01.01.01** |
 | :-------------: |:-------------:|
-| **Use Case Name**        | AddTask |
 | **Participating Actors** | Task requester |
 | **Goal** | Task Requestor adds a task to their list of tasks |
 | **Trigger** | Task Requestor chooses the Add Task option on the My Listings page |
