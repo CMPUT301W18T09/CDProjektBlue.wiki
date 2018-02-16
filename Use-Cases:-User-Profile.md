@@ -1,11 +1,7 @@
-### User Profile
+### MakeProfile
 
-US 03.01.01
-
-
-| **Use Case Name**        | **MakeProfile** |
-| :-------------: |:-------------:|
-| **Participating Actors** | Task Provider, Task Requester |
+| **Use Case Number** | UC 03.01.01 |
+|:---:|:---:|| **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Make a profile with a username and contact info (username, email, phone number, full name, password) |
 | **Trigger** | Task Provider, Task Requester choose Sign Up option |
 | **Precondition** | Task Provider or Task Requester does not have a profile |
@@ -23,11 +19,10 @@ US 03.01.01
 | **Related Artifacts** |  US 03.01.01 |
 
 
+### EditProfile
 
-US 03.01.02
-
-| **Use Case Name**        | **EditProfile** |
-| :-------------: |:-------------:|
+| **Use Case Number** | UC 03.02.01 |
+|:---:|:---:|
 | **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Edit your profile's contact info |
 | **Trigger** | Task Provider, Task Requester choose Account option from menu |
@@ -43,8 +38,8 @@ US 03.01.02
 
 ### ViewProfile
 
-| **Use Case Name**        | **ViewProfile** |
-| **Related Artifacts** |  US 03.01.01 |
+| **Use Case Number** | UC 03.03.01 |
+|:---:|:---:|
 | **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | See a Task Provider or Task Requester's profile |
 | **Trigger** | Task Provider or Task Requester choose a username |
