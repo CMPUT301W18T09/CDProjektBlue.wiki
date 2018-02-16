@@ -38,7 +38,7 @@
 | **Basic Flow 1** | System shows the list of all tasks that belong to the task requester |
 | **Exception 1** | If no tasks have been requested |
 | 1.1 | System displays message |
-| **Related Artifacts** | US 01.02.01 |
+| **Related Artifacts** | [US 01.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics) |
 
 <br>
 
@@ -66,7 +66,7 @@
 | **Exception 2.4** | If the description is greater than 300 characters in length |
 | 2.4.1 | System displays an error message |
 | 2.4.2 | System returns to step 2 |
-| **Related Artifacts** | US 01.01.02, US 01.01.03, US 01.03.01, US 09.01.01, US 09.03.01, US 10.01.01  |
+| **Related Artifacts** | [US 01.01.02, US 01.01.03, US 01.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), US 09.01.01, US 09.03.01, US 10.01.01  |
 
 <br>
 
