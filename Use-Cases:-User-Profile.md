@@ -1,7 +1,8 @@
 ### MakeProfile
 
 | **Use Case Number** | UC 03.01.01 |
-|:---:|:---:|| **Participating Actors** | Task Provider, Task Requester |
+|:---:|:---:|
+| **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | Make a profile with a username and contact info (username, email, phone number, full name, password) |
 | **Trigger** | Task Provider, Task Requester choose Sign Up option |
 | **Precondition** | Task Provider or Task Requester does not have a profile |
