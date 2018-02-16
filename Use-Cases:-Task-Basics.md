@@ -28,7 +28,7 @@
 | 4.1 | System stores task in a local cache |
 | 4.2 | System re-connects to server |
 | 4.3 | System sends cached task to server |
-| **Related Artifacts** | [US 01.01.01, US 01.01.02, US 01.01.03](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), [US 02.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-details), [US 09.01.01, US 09.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs), [US 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps)  |
+| **Related Artifacts** | [US 01.01.01, US 01.01.02, US 01.01.03](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), [US 02.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-details), [US 08.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#offline-behavior), [US 09.01.01, US 09.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs), [US 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps)  |
 
 
 ### ViewTaskList
@@ -76,7 +76,7 @@
 | **Exception 3** | System is unable to store the changes to the server |
 | 3.1 | System stores task to local cache |
 | 3.2 | Upon re-connection to server task in cache is sent to the server |
-| **Related Artifacts** | [US 01.01.02, US 01.01.03, US 01.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), [US 09.01.01, US 09.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs), [US 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps)  |
+| **Related Artifacts** | [US 01.01.02, US 01.01.03, US 01.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), [US 08.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#offline-behavior), [US 09.01.01, US 09.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs), [US 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps)  |
 
 <br>
 
@@ -92,4 +92,4 @@
 | **Basic Flow 1** | System removes task |
 | **Exception 1** | Task does not exist |
 | 1.1 | System reports task as deleted |
-| **Related Artifacts** | [US 01.04.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics) |
+| **Related Artifacts** | [US 01.04.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics), [US 08.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#offline-behavior) |
