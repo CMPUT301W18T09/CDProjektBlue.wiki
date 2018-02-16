@@ -92,4 +92,4 @@
 | **Basic Flow 1** | System removes task |
 | **Exception 1** | Task does not exist |
 | 1.1 | System reports task as deleted |
-| **Related Artifacts** | US 01.04.01 |
+| **Related Artifacts** | [US 01.04.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-basics) |
