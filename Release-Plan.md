@@ -5,7 +5,7 @@ Each sprint has a number of modules to be completed. Modules that take two sprin
 
 An image of the release plan has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
 
-#### Requirements__
+#### Requirements
 
 ![](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Requirements.png?raw=true)
 
