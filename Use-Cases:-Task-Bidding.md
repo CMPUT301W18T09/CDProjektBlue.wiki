@@ -29,7 +29,7 @@
 | **Exception 1** | If the Task Provider has not made any bids |
 | 1.1 | System displays an empty result list |
 | **Exception 2** | System is unable to access task details |
-| 2.1 | System notifies user of error |
+| 2.1 | System notifies task provider of error |
 | 2.2 | System returns to tasks list for task provider |
 | **Related Artifacts** | US 05.02.01 |
 
@@ -64,7 +64,7 @@
 | **Exception 1** | If the Task Requester has no tasks with status bidded |
 | 1.1 | System displays empty result list |
 | **Exception 3** | System is unable to access task details |
-| 3.1 | System notifies user of error |
+| 3.1 | System notifies task requester of error |
 | 3.2 | System returns to tasks list for task Requester |
 | **Related Artifacts** | US 05.04.01 |
 
@@ -112,5 +112,5 @@
 | **Postcondition** | On success, the declined bid no longer exists in the bids list for the given task |
 | **Basic Flow 1** | System removes bid from list of bids for the given task |
 | **Exception 1** | System is unable to change task status |
-| 1.1 | System notifies task requester that the change did not occur and they should try again when they regain connectivity |
+| 1.1 | System notifies task requester of error |
 | **Related Artifacts** | US 05.07.01 |
