@@ -23,36 +23,8 @@
 | **Exception 3** | If the photograph exceeds the maximum size |
 | 3.1 | System displays error message |
 | 3.2 | System returns to step 1 |
-| **Related Artifacts** | US 01.01.01, US 01.01.02, US 01.01.03 US 02.02.01, US 09.01.01, US 09.03.01, US 10.01.01  |
+| **Related Artifacts** | US 01.01.01, US 01.01.02, US 01.01.03, US 02.02.01, US 09.01.01, US 09.03.01, US 10.01.01  |
 
-<br>
-
-### AssertTaskTitleLength
-| **Use Case Number** | **UC 01.01.02** |
-| :------------- |:-------------|
-| **Participating Actors** | Task Requester |
-| **Goal** | Task title at most 30 characters |
-| **Trigger** | Task is added |
-| **Precondition** | Added task has title greater than 30 characters in length |
-| **Postcondtion** | Task requester is notified of constraint |
-| **Basic Flow 1** | System displays error message |
-| **Related Artifacts** | US 01.01.02 |
-
-<br>
-
-### AssertTaskDescriptionLength
-
-| **Use Case Number** | **UC 01.01.03** |
-| :------------- |:-------------|
-| **Participating Actors** | Task Requester |
-| **Goal** | Task description is at most 300 characters |
-| **Trigger** | Task is added |
-| **Precondition** | Added task has description of greater than 300 characters in length |
-| **Postcondtion** | Task requester is notified of constraint |
-| **Basic Flow 1** | System displays error message  |
-| **Related Artifacts** | US 01.01.03 |
-
-<br>
 
 ### ViewTaskList
 
