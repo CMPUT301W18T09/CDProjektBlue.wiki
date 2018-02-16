@@ -1,6 +1,6 @@
-### Task Done
+### SetTaskDone
 
-| **Use Case Name**        | **SetTaskDone** |
+| **Use Case Number** | **UC 07.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Change a task status from 'assigned' to 'done' |
@@ -10,9 +10,9 @@
 | **Basic Flow 1** | System changes status of task from 'assigned' to 'done' |
 | **Related Artifacts** | US 02.02.01, US 07.01.01 |
 
-<br>
+### RepostTask
 
-| **Use Case Name**        | **RepostTask** |
+| **Use Case Number** | **UC 07.02.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Change the status of an 'assigned' task to 'requested' |
