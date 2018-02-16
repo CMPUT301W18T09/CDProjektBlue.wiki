@@ -1,5 +1,4 @@
 ### SpecifyTaskLocation
-
 | **Use Case Number** | **UC 10.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
@@ -14,7 +13,6 @@
 | **Related Artifacts** | US 10.01.01 |
 
 ### ViewTaskLocation
-
 | **Use Case Number** | **UC 10.02.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider|
@@ -26,7 +24,6 @@
 | **Related Artifacts** | US 10.02.01 |
 
 ### RecentTaskMapView
-
 | **Use Case Number** | **UC 10.03.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Provider |
