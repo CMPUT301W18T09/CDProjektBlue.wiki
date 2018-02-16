@@ -3,12 +3,12 @@
 | **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
 |:---:|:---:|:---:|:---:|
 | Part 4 | 0 | XML | Feb. 22 |
-| Part 4 | 1 | Task Basics, Task Details, User Profile | Mar. 01 |
-| Part 4 | 2 | Task Basics, Searching, Elastic Search| Mar. 08|
-| Part 4 | 3 | ElasticSearch, Offline Behaviour, Task Bidding| Mar. 15 |
-| Part 5 | 4 | Task Assignment, Photographs, Geolocation | Mar. 22 |
-| Part 5 | 5 | Task Done, Wow Factor | Mar. 29 |
-| Part 5 | 6 | Wow Factor | Apr. 05 |
+| Part 4 | 1 | [Task Basics](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics), [Task Details](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Details), [User Profile](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-User-Profile) | Mar. 01 |
+| Part 4 | 2 | [Task Basics](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics), [Searching](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Searching), Elastic Search | Mar. 08|
+| Part 4 | 3 | Offline Behaviour, [Task Bidding](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Bidding)| Mar. 15 |
+| Part 5 | 4 | [Task Assignment](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Assigned), [Photographs](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Photographs), [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | Mar. 22 |
+| Part 5 | 5 | [Task Done](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Done), [Wow Factor ](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/%22Wow%22-Factor)| Mar. 29 |
+| Part 5 | 6 | [Wow Factor](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/%22Wow%22-Factor) | Apr. 05 |
 
 Note: Each internal deadline is a Thursday.
 
@@ -50,5 +50,3 @@ An image of the release plan with a more sophisticated view of the timeline has 
 | [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | [UC 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#specifytasklocation) | [SpecifyTaskLocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#specifytasklocation)| [UC 01.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics#addtask) |
 | [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | [UC 10.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#viewtasklocation) | [ViewTaskLocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#viewtasklocation) | [UC 02.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Details#viewtaskdetails) |
 | [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | [UC 10.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#recenttaskmapview) | [RecentTaskMapView](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#recenttaskmapview) | [UC 10.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps#viewtasklocation) |
-
-An image of the requirements has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Requirements.png?raw=true) for your convenience.
