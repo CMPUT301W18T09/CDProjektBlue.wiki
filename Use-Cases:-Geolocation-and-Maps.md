@@ -1,4 +1,4 @@
-[### SpecifyTaskLocation](#specify-task-location)
+### SpecifyTaskLocation
 
 | **Use Case Number** | **UC 10.01.01** |
 | :-------------: |:-------------:|
