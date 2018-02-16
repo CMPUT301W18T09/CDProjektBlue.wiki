@@ -1,6 +1,6 @@
-### Offline Behaviour
+### StoreTaskLocally
 
-| **Use Case Name**        | **StoreTasksLocally** |
+| **Use Case Number** | **UC 08.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Store tasks locally when not able to be stored remotely |
