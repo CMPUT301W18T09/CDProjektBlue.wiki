@@ -27,10 +27,9 @@
 
 <br>
 
-
-| **Use Case Number** | **UC 01.02** |
+### AssertTaskTitleLength
+| **Use Case Number** | **UC 01.01.02** |
 | :------------- |:-------------|
-| **Use Case Name**        | **AssertTaskTitleLength** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task title at most 30 characters |
 | **Trigger** | Task is added |
@@ -41,9 +40,10 @@
 
 <br>
 
-| **Use Case Number** | **UC 01.02** |
+### AssertTaskDescriptionLength
+
+| **Use Case Number** | **UC 01.01.03** |
 | :------------- |:-------------|
-| **Use Case Name**        | **AssertTaskDescriptionLength** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task description is at most 300 characters |
 | **Trigger** | Task is added |
@@ -54,9 +54,10 @@
 
 <br>
 
-| **Use Case Number** | **UC 01.02** |
+### ViewTaskList
+
+| **Use Case Number** | **UC 01.02.01** |
 | :-------------: |:-------------:|
-| **Use Case Name**        | **ViewTaskList** |
 | **Participating Actors** | Task requester |
 | **Goal** | Task requester views a list of all of their requested tasks |
 | **Trigger** | Task requester chooses the My Requests option |
@@ -69,9 +70,10 @@
 
 <br>
 
-| **Use Case Number** | **UC 01.03** |
+### EditTask
+
+| **Use Case Number** | **UC 01.03.01** |
 | :-------------: |:-------------:|
-| **Use Case Name**        | **EditTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester edits their title or description of their task |
 | **Trigger** | Task Requester selects an existing requested task  |
@@ -96,9 +98,10 @@
 
 <br>
 
-| **Use Case Number** | **UC 01.04** |
+### DeleteTask
+
+| **Use Case Number** | **UC 01.04.01** |
 | :-------------: |:-------------:|
-| **Use Case Name**        | **DeleteTask** |
 | **Participating Actors** | Task Requester |
 | **Goal** | Task Requester deletes one of their tasks |
 | **Trigger** | Task Requester chooses the delete task option from edit task window |
