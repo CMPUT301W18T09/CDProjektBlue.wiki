@@ -20,6 +20,7 @@ US 03.01.01
 | **Exceptions 2.2** | If any contact info is left blank |
 | 2.2.1 | System shows error message |
 | 2.2.2 | System goes back to step 2 |
+| **Related Artifacts** |  US 03.01.01 |
 
 
 
@@ -38,15 +39,16 @@ US 03.01.02
 | **Exceptions 2.1** | If any contact info is left blank |
 | 2.1.1 | System shows error message |
 | 2.1.2 | System goes back to step 2 |
+| **Related Artifacts** |  US 03.02.01 |
 
-US 03.01.03
+### ViewProfile
 
 | **Use Case Name**        | **ViewProfile** |
-| :-------------: |:-------------:|
+| **Related Artifacts** |  US 03.01.01 |
 | **Participating Actors** | Task Provider, Task Requester |
 | **Goal** | See a Task Provider or Task Requester's profile |
 | **Trigger** | Task Provider or Task Requester choose a username |
 | **Precondition** | Username is on shown on screen |
 | **Postcondtion** | On success, Task Provider or Task Requester see selected Task Provider or Task Requester's profile |
 | **Basic Flow 1** | Selected Task Provider or Task Requester's profile shown |
-| **Exceptions 1** | ---|
+| **Related Artifacts** |  US 03.03.01 |
