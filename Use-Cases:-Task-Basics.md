@@ -1,4 +1,5 @@
-<p align="centre">### AddTask</p>
+| ### AddTask |
+| :---: |
 
 | **Use Case Number** | **UC 01.01.01** |
 | :-------------: |:-------------:|
