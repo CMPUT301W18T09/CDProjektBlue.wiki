@@ -1,11 +1,11 @@
-#### Release Plan
+### Release Plan
 
 
 Each sprint has a number of modules to be completed. Modules that take two sprints to complete will be reviewed by the team at the end of the first week, and revisions will be made in the second week. Each module has potentially many use cases. (You can find associated use cases for each module in the requirements table below.) The idea is to have all uses cases for any module implemented and working by the end of the respective sprint deadlines.
 
 An image of the release plan has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
 
-#### Requirements
+### Requirements
 
 | **Use Case Category** | **Use Case Number** | **Use Case Name** |
 |:---:|:---:|:---:|
@@ -41,7 +41,7 @@ An image of the requirements has been provided [here](https://github.com/CMPUT30
 
 Work directly related to application implementation has been split into "modules". That is, the release plan refers directly to, and only to, code-dependent portions of the project. For the purpose of this release plan, components like code documentation or test cases are not included as we consider them principle to each module, and should not be an independent component of the release plan. 
 
-#### Mapping to Requirements
+### Mapping to Requirements
 
 The release plan highlights each module, some with respect to application requirements. In the case of application requirements, there is a table noted below the release plan that highlights a direct mapping between use case categories and module names. 
 
