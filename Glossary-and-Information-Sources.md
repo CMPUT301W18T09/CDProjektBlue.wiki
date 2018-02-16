@@ -1,11 +1,13 @@
 ## Application Domain Terminology
-**Task**: In project management, a task is an activity that needs to be accomplished within a defined period of time or by a deadline to work towards work-related goals. (1)
+**Task**: In project management, a task is an activity that needs to be accomplished within a defined period of time or by a deadline to work towards work-related goals. [(1)](https://en.wikipedia.org/wiki/Task_(project_management))
 
-**Bid**: Bidding is an offer (often competitive) to set a price by an individual or business for a product or service or a demand that something be done. Bidding is used to determine the cost or value of something. (2)
+**Bid**: Bidding is an offer (often competitive) to set a price by an individual or business for a product or service or a demand that something be done. Bidding is used to determine the cost or value of something. [(2)](https://en.wikipedia.org/wiki/Bidding)
 
 **Task Provider**: An individual (person) who provides a Task to a Task Requester.
 
 **Task Requester**: An individual (person) who receives the services outlined by a Task from a Task Provider.
+
+**User**: A system user is a person who interacts with a system, typically through an interface, to extract some functional benefit. [(3)](https://en.wikipedia.org/wiki/User_(system)) That is, a user is any person who uses the application as either a Task Provider, Task Requester, or simply holds an account but has neither provided a service nor a request.
 
 **Task Status**: The current state of a Task proposed by a Task Requester.
 * Requested: a Task has been proposed and is awaiting a Bid by a Task Provider
@@ -16,7 +18,8 @@
 ## Informational References:<br>
 1. Task (https://en.wikipedia.org/wiki/Task_(project_management))<br>
 2. Bid/Bidding (https://en.wikipedia.org/wiki/Bidding)<br>
-3. Application Specific User Stories (https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories)<br>
+3. User (https://en.wikipedia.org/wiki/User_(system))<br>
+4. Application Specific User Stories (https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories)<br>
 
 ## Similar or Competing products
 
