@@ -1,6 +1,6 @@
-### Geolocation and Maps
+### SpecifyTaskLocation
 
-| **Use Case Name**        | **SpecifyTaskLocation** |
+| **Use Case Number** | **UC 10.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester |
 | **Goal** | Set location of task on a map |
@@ -13,7 +13,9 @@
 | 1.2 | System prompts Task Requester to re-enter location |
 | **Related Artifacts** | US 10.01.01 |
 
-| **Use Case Name**        | **ViewTaskLocation** |
+### ViewTaskLocation
+
+| **Use Case Number** | **UC 10.02.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider|
 | **Goal** | View a task location on a map |
@@ -23,7 +25,9 @@
 | **Basic Flow 1** | System shows map view with task location |
 | **Related Artifacts** | US 10.02.01 |
 
-| **Use Case Name**        | **RecentTaskMapView** |
+### RecentTaskMapView
+
+| **Use Case Number** | **UC 10.03.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Provider |
 | **Goal** | See all requested or bidded tasks within 5km of them on a map |
