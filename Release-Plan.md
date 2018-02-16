@@ -1,9 +1,11 @@
-__Release Plan__ 
+#### Release Plan
 
-![](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true)
-<br>
 
-__Requirements__
+Each sprint has a number of modules to be completed. Modules that take two sprints to complete will be reviewed by the team at the end of the first week, and revisions will be made in the second week. Each module has potentially many use cases. (You can find associated use cases for each module in the Requirements table below.) The idea is to have all uses cases for any module implemented and working by the end of the respective sprint deadlines.
+
+An image of the release plan has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
+
+#### Requirements__
 
 ![](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Requirements.png?raw=true)
 
