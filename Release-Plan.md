@@ -12,13 +12,13 @@
 
 Note: Each internal deadline is a Thursday.
 
-Each week has a number of modules to be completed. Modules that take two weeks to complete will be reviewed by the team at the end of the first week, and revisions will be made in the second week. Each module has potentially many use cases. You can find associated use cases for each module in the [requirements](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Release-Plan#requirements) table below. Please note the direct mapping between requirements to release plan deadlines. The idea is to have all uses cases for any module implemented and working by the end of the respective weekly deadlines. That is, by each deadline, there will be working software to be presented to our mentor.
+Each week has a number of modules to be completed. Modules that take two weeks to complete will be reviewed by the team at the end of the first week, and revisions will be made in the second week. Each module has potentially many use cases. You can find associated use cases for each module in the [requirements](Release-Plan#requirements) table below. Please note the direct mapping between requirements to release plan deadlines. The idea is to have all uses cases for any module implemented and working by the end of the respective weekly deadlines. That is, by each deadline, there will be working software to be presented to our mentor.
 
 Work directly related to application implementation has been split into "modules". That is, the release plan refers directly to, and only to, code-dependent portions of the project. For the purpose of this release plan, components like code documentation or test cases are not included as we consider them principle to each module, and should not be an independent component of the release plan. 
 
 Modules that were regarded as being of higher importance to the functionality of the app are assigned to be worked on first and foremost. We found that the most "risky" components of the application were those that were cornerstones of the user experience, and so they have been prioritized to be completed by the Project Part 4 deadline. Notably, in coordination with the Project Part 4 requirements, ElasticSearch and Offline Behaviour will also have been implemented by the deadline to facilitate server connectivity.
 
-An image of the release plan with a more sophisticated view of the timeline has been provided [here](https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
+An image of the release plan with a more sophisticated view of the timeline has been provided [here](CMPUT301W18T09/CDProjektBlue/blob/master/doc/ReleasePlan.png?raw=true) for your convenience.
 
 
 ### Requirements
