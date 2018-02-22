@@ -4,11 +4,11 @@
 |:---:|:---:|:---:|:---:|
 | Part 4 | 0 | XML | Feb. 22 |
 | Part 4 | 1 | [Task Basics](Use-Cases%3A-Task-Basics), [Task Details](Use-Cases%3A-Task-Details), [User Profile](Use-Cases%3A-User-Profile) | Mar. 01 |
-| Part 4 | 2 | [Task Basics](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics), [Searching](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Searching), Elastic Search | Mar. 08|
-| Part 4 | 3 | Offline Behaviour, [Task Bidding](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Bidding)| Mar. 15 |
-| Part 5 | 4 | [Task Assignment](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Assigned), [Photographs](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Photographs), [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | Mar. 22 |
-| Part 5 | 5 | [Task Done](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Done), [Wow Factor ](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/%22Wow%22-Factor)| Mar. 29 |
-| Part 5 | 6 | [Wow Factor](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/%22Wow%22-Factor) | Apr. 05 |
+| Part 4 | 2 | [Task Basics](Use-Cases%3A-Task-Basics), [Searching](Use-Cases%3A-Searching), Elastic Search | Mar. 08|
+| Part 4 | 3 | Offline Behaviour, [Task Bidding](Use-Cases%3A-Task-Bidding)| Mar. 15 |
+| Part 5 | 4 | [Task Assignment](Use-Cases%3A-Task-Assigned), [Photographs](Use-Cases%3A-Photographs), [Geolocation](Use-Cases%3A-Geolocation-and-Maps) | Mar. 22 |
+| Part 5 | 5 | [Task Done](Use-Cases%3A-Task-Done), [Wow Factor ](%22Wow%22-Factor)| Mar. 29 |
+| Part 5 | 6 | [Wow Factor](%22Wow%22-Factor) | Apr. 05 |
 
 Note: Each internal deadline is a Thursday.
 
