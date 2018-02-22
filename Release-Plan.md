@@ -3,7 +3,7 @@
 | **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
 |:---:|:---:|:---:|:---:|
 | Part 4 | 0 | XML | Feb. 22 |
-| Part 4 | 1 | [Task Basics](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics), [Task Details](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Details), [User Profile](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-User-Profile) | Mar. 01 |
+| Part 4 | 1 | [Task Basics](task-basics.md), [Task Details](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Details), [User Profile](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-User-Profile) | Mar. 01 |
 | Part 4 | 2 | [Task Basics](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Basics), [Searching](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Searching), Elastic Search | Mar. 08|
 | Part 4 | 3 | Offline Behaviour, [Task Bidding](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Bidding)| Mar. 15 |
 | Part 5 | 4 | [Task Assignment](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Task-Assigned), [Photographs](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Photographs), [Geolocation](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/Use-Cases:-Geolocation-and-Maps) | Mar. 22 |
