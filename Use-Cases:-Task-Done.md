@@ -10,7 +10,7 @@
 | **Basic Flow 1** | System changes status of task from 'assigned' to 'done' |
 | **Exception 1** | System can not access task |
 | 1.1 | System reports error to task requester |
-| **Related Artifacts** | [US 02.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-details), [US 07.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-done) |
+| **Related Artifacts** | [US 02.02.01](User-Stories#task-details), [US 07.01.01](User-Stories#task-done) |
 
 ### RepostTask
 
@@ -24,4 +24,4 @@
 | **Basic Flow 1** | System changes the status to 'requested' |
 | **Exception 1** | System can not access task |
 | 1.1 | System reports error to task requester |
-| **Related Artifacts** | [US 02.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-details), [US 07.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-done) |
+| **Related Artifacts** | [US 02.02.01](User-Stories#task-details), [US 07.02.01](User-Stories#task-done) |
