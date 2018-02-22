@@ -22,7 +22,7 @@
 | **Exceptions 2.4** | Task Provider or Task Requester enters improper format or invalid characters |
 | 2.4.1 | System shows error message |
 | 2.4.2 | System goes back to step 2 |
-| **Related Artifacts** |  [US 03.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#user-profile) |
+| **Related Artifacts** |  [US 03.01.01](User-Stories#user-profile) |
 
 
 ### EditProfile
@@ -45,7 +45,7 @@
 | 2.2.2 | System goes back to step 2 |
 | **Exceptions 2.3** | Task Provider or Task Requester decides not to change profile |
 | 2.3.1 | System returns to previous activity |
-| **Related Artifacts** |  [US 03.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#user-profile) |
+| **Related Artifacts** |  [US 03.02.01](User-Stories#user-profile) |
 
 ### ViewProfile
 
@@ -59,4 +59,4 @@
 | **Basic Flow 1** | Selected Task Provider or Task Requester's profile shown |
 | **Exceptions 1** | System can not access user profile |
 | 1.1 | System reports error to user |
-| **Related Artifacts** |  [US 03.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#user-profile) |
+| **Related Artifacts** |  [US 03.03.01](User-Stories#user-profile) |
