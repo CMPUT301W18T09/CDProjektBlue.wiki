@@ -37,6 +37,8 @@
 
 ## Similar or Competing products
 
+You can find below a list of competing or similar products to the one we are currently developing. The most common similarity is the functionality of providing and requesting tasks. Some differences between what is noted below and our application is that the products below may operate as both mobile or web applications, while ours is restricted to android mobile devices. As well, some of the products below place restrictions on the type of tasks that may be requested.
+
 TaskRabbit (https://www.taskrabbit.com/)<br>
 Airtasker (https://www.airtasker.com/)<br>
 laborme (http://labormeapp.com/)<br>
