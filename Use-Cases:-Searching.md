@@ -15,4 +15,4 @@
 | 1.2 | System prompts user to enter different keywords |
 | 2 | Task provider no longer wishes to submit keywords |
 | 2.1 | System returns to previous activity |
-| **Related Artifacts** | [US 04.01.01, US 04.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#searching) |
+| **Related Artifacts** | [US 04.01.01, US 04.02.01](User-Stories#searching) |
