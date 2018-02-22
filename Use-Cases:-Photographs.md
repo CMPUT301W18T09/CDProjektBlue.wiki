@@ -16,7 +16,7 @@
 | 2 | If the photograph exceeds the maximum size |
 | 2.1 | System displays an error message |
 | 2.2 | System returns to step 2 |
-| **Related Artifacts** | [US 09.01.01, US 09.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs)  |
+| **Related Artifacts** | [US 09.01.01, US 09.03.01](User-Stories#photographs)  |
 
 ### ViewTaskPhotograph
 
@@ -31,4 +31,4 @@
 | **Exceptions 1** | Photo can not be found |
 | 1.1 | System informs users that photo can't be found
 | 1.2 | Task details are displayed |
-| **Related Artifacts** | [US 09.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#photographs)  |
+| **Related Artifacts** | [US 09.02.01](User-Stories#photographs)  |
