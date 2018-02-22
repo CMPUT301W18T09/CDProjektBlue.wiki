@@ -14,7 +14,7 @@
 | 2 | Task Requester no longer wants to enter location |
 | 2.1 | Task Requester leaves location blank |
 | 2.2 | System continues to add task | 
-| **Related Artifacts** | [US 10.01.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps) |
+| **Related Artifacts** | [US 10.01.01](User-Stories#geolocation-and-maps) |
 
 ### ViewTaskLocation
 | **Use Case Number** | **UC 10.02.01** |
@@ -25,7 +25,7 @@
 | **Precondition** | Selected has a location |
 | **Postcondtion** | On success, task location is shown on map |
 | **Basic Flow 1** | System shows map view with task location |
-| **Related Artifacts** | [US 10.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps) |
+| **Related Artifacts** | [US 10.02.01](User-Stories#geolocation-and-maps) |
 
 ### RecentTaskMapView
 | **Use Case Number** | **UC 10.03.01** |
@@ -39,4 +39,4 @@
 | **Exceptions 1** | If location is unavailable |
 | 1.1 | System informs user that it can not locate the user |
 | 1.2 | System returns to previous previous activity |
-| **Related Artifacts** | [US 10.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#geolocation-and-maps) |
+| **Related Artifacts** | [US 10.03.01](User-Stories#geolocation-and-maps) |
