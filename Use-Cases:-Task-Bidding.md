@@ -12,7 +12,7 @@
 | 1.1.1 | System displays an error |
 | **Exception 1.2** | If the monetary bid value is empty |
 | 1.2.1 | System displays an error message |
-| **Related Artifacts** | [US 05.01.01, US 05.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.01.01, US 05.03.01](User-Stories#task-bidding) |
 
 ### ViewProviderBiddedTasks
 
@@ -31,7 +31,7 @@
 | **Exception 2** | System is unable to access task details |
 | 2.1 | System notifies task provider of error |
 | 2.2 | System returns to tasks list for task provider |
-| **Related Artifacts** | [US 05.02.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.02.01](User-Stories#task-bidding) |
 
 ### TaskBidNotification
 
@@ -47,7 +47,7 @@
 | 3 | Task requestor can ignore notification or click on notification to bring up task details |
 | **Exception 2** | Task requestor has notifications disabled |
 | 2.1 | System does not send notification |
-| **Related Artifacts** | [US 05.03.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.03.01](User-Stories#task-bidding) |
 
 ### ViewRequesterBiddedTasks
 
@@ -66,7 +66,7 @@
 | **Exception 3** | System is unable to access task details |
 | 3.1 | System notifies task requester of error |
 | 3.2 | System returns to tasks list for task Requester |
-| **Related Artifacts** | [US 05.04.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.04.01](User-Stories#task-bidding) |
 
 ### ViewRequestedTaskBids
 
@@ -83,7 +83,7 @@
 | **Exception 1.2** | System can't access task details |
 | 1.2.1 | System notifies task requester of the error |
 | 1.2.2 | System returns to displaying the list of tasks |
-| **Related Artifacts** | [US 05.05.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.05.01](User-Stories#task-bidding) |
 
 ### AcceptBid
 
@@ -99,7 +99,7 @@
 | 3 | System clears all other bids on the given task |
 | **Exception 1** | System is unable to change task status |
 | 1.1 | System notifies task requester that the bid was not accepted and they should try again when they regain connectivity |
-| **Related Artifacts** | [US 05.06.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.06.01](User-Stories#task-bidding) |
 
 ### DeclineBid
 
@@ -113,4 +113,4 @@
 | **Basic Flow 1** | System removes bid from list of bids for the given task |
 | **Exception 1** | System is unable to change task status |
 | 1.1 | System notifies task requester of error |
-| **Related Artifacts** | [US 05.07.01](https://github.com/CMPUT301W18T09/CDProjektBlue/wiki/User-Stories#task-bidding) |
+| **Related Artifacts** | [US 05.07.01](User-Stories#task-bidding) |
