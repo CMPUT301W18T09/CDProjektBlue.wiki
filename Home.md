@@ -22,7 +22,7 @@ Welcome to the CDProjektBlue wiki!
 
 2. [Object-Oriented Analysis and Design](UML)
 
-3. Unit tests can be found [here](CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+3. Unit tests can be found [here](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
 
 
 ### Part 4
