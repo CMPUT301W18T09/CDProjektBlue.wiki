@@ -22,7 +22,7 @@ Welcome to the CDProjektBlue wiki!
 
 2. [Object-Oriented Analysis and Design](UML)
 
-3. Unit tests can be found [here](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+3. Unit tests can be found [here](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid). In coordination with the rubric, unit tests were only done for "model" classes. In particular, only two model classes exist that have functions that required testing. Those are the Task class and the User class. All other model classes did not have functions that should be unit tested.
 
 
 ### Part 4
