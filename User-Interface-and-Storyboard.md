@@ -1,7 +1,7 @@
 #### User Interface 
 
-[[LayoutDescription.png]]
+![Layout Description](/CMPUT301W18T09/CDProjektBlue/wiki/LayoutDescription.png)
 
 #### Storyboard
 
-[[Storyboard.png]]
+![Storyboard](/CMPUT301W18T09/CDProjektBlue/wiki/Storyboard.png)
