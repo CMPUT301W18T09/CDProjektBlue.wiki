@@ -17,8 +17,9 @@ Welcome to the CDProjektBlue wiki!
 
 1. Regarding mentor feedback:
     * Any links that can be made relative have been made so
+    * Images were added to the wiki repository
     * Length and detail of the Glossary has been improved
-    * TODO: Storyboard - remove password, remove hands, include two way arrows, unify Task Details
+    * Storyboard: hands removed, included two way arrows
 
 2. [Object-Oriented Analysis and Design](UML)
 
