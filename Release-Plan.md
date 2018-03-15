@@ -1,4 +1,22 @@
-### Release Plan
+### Revised Release Plan
+
+Completed Use Story Categories
+* [Task Basics](Use-Cases%3A-Task-Basics)
+* [Task Details](Use-Cases%3A-Task-Details)
+* [User Profile](Use-Cases%3A-User-Profile)
+* Elastic Search
+* [Task Assignment](Use-Cases%3A-Task-Assigned)
+* [Photographs](Use-Cases%3A-Photographs)
+* [Task Done](Use-Cases%3A-Task-Done)
+
+| **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
+|:---:|:---:|:---:|:---:|
+| Part 5 | 4 |
+| Part 5 | 5 |
+| Part 5 | 6 |
+
+
+### Release Plan (OLD)
 
 | **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
 |:---:|:---:|:---:|:---:|
