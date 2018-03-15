@@ -1,4 +1,4 @@
-## Task Basics
+## Task Basics &#9989;
 
 US 01.01.01 &#9989;
 <br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
@@ -12,13 +12,13 @@ US 01.01.03 &#9989;
 US 01.02.01 &#9989;
 <br>As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-US 01.03.01 
+US 01.03.01 &#9989;
 <br>As a task requester, I want to edit the details for any one of my tasks.
 
 US 01.04.01 &#9989;
 <br>As a task requester, I want to delete a task of mine.
 
-## Task Details
+## Task Details &#9989;
 
 US 02.01.01 &#9989;
 <br>As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
@@ -28,7 +28,7 @@ US 02.02.01 &#9989;
 
 Bidded means at least one provider bidded on the task.
 
-## User Profile
+## User Profile &#9989;
 
 US 03.01.01 &#9989;
 <br>As a user, I want a profile with a unique username and my contact information.
@@ -88,18 +88,18 @@ US 07.02.01 &#9989;
 
 ## Offline behavior
 
-US 08.01.01
+US 08.01.01 
 <br>As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
 
-## Photographs
+## Photographs &#9989;
 
-US 09.01.01
+US 09.01.01 &#9989;
 <br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-US 09.02.01
+US 09.02.01 &#9989;
 <br>As a task requester or provider, I want to view any attached photograph for a task.
 
-US 09.03.01
+US 09.03.01 &#9989;
 <br>As a system admin, I want each photograph to be under 65536 bytes in size.
 
 ## Geolocation and Maps
