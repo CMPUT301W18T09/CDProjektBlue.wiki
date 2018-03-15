@@ -1,10 +1,13 @@
 ## Task Basics
 
-US 01.01.01 &#9989; <br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+US 01.01.01 &#9989;
+<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
-US 01.01.02 &#9989; <br>As a task requester, I want the maximum length of the task title to be at least 30 characters.
+US 01.01.02 &#9989;
+<br>As a task requester, I want the maximum length of the task title to be at least 30 characters.
 
-US 01.01.03 &#9989; <br>As a task requester, I want the maximum length of the task description to be at least 300 characters.
+US 01.01.03 &#9989;
+<br>As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
 US 01.02.01 &#9989;
 <br>As a task requester, I want to view a list of my tasks, with their titles and statuses.
@@ -17,23 +20,23 @@ US 01.04.01 &#9989;
 
 ## Task Details
 
-US 02.01.01
+US 02.01.01 &#9989;
 <br>As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
-US 02.02.01
+US 02.02.01 &#9989;
 <br>As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 
 Bidded means at least one provider bidded on the task.
 
 ## User Profile
 
-US 03.01.01
+US 03.01.01 &#9989;
 <br>As a user, I want a profile with a unique username and my contact information.
 
-US 03.02.01
+US 03.02.01 &#9989;
 <br>As a user, I want to edit the contact information in my profile.
 
-US 03.03.01
+US 03.03.01 &#9989;
 <br>As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
 ## Searching
@@ -46,41 +49,41 @@ US 04.02.01
 
 ## Task Bidding
 
-US 05.01.01
+US 05.01.01 &#9989;
 <br>As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
-US 05.02.01
+US 05.02.01 &#9989;
 <br>As a task provider, I want to view a list of tasks with status bidded, that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
-US 05.03.01
+US 05.03.01 
 <br>As a task requester, I want to be notified of a bid on my tasks.
 
-US 05.04.01
+US 05.04.01 &#9989;
 <br>As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-US 05.05.01
+US 05.05.01 &#9989;
 <br>As a task requester, I want to view the bids on one of my tasks.
 
-US 05.06.01
+US 05.06.01 &#9989;
 <br>As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 
-US 05.07.01
+US 05.07.01 &#9989;
 <br>As a task requester, I want to decline a bid on one of my tasks.
 
-## Task Assigned
+## Task Assigned &#9989;
 
-US 06.01.01
+US 06.01.01 &#9989;
 <br>As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
 
-US 06.02.01
+US 06.02.01 &#9989;
 <br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
-## Task Done
+## Task Done &#9989;
 
-US 07.01.01
+US 07.01.01 &#9989;
 <br>As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-US 07.02.01
+US 07.02.01 &#9989;
 <br>As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
 ## Offline behavior
