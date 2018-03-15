@@ -1,18 +1,18 @@
 ## Task Basics
 
-US 01.01.01 <br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+US 01.01.01 &#9989; <br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
-US 01.01.02 <br>As a task requester, I want the maximum length of the task title to be at least 30 characters.
+US 01.01.02 &#9989; <br>As a task requester, I want the maximum length of the task title to be at least 30 characters.
 
-US 01.01.03 <br>As a task requester, I want the maximum length of the task description to be at least 300 characters.
+US 01.01.03 &#9989; <br>As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
-US 01.02.01
+US 01.02.01 &#9989;
 <br>As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-US 01.03.01
+US 01.03.01 
 <br>As a task requester, I want to edit the details for any one of my tasks.
 
-US 01.04.01
+US 01.04.01 &#9989;
 <br>As a task requester, I want to delete a task of mine.
 
 ## Task Details
