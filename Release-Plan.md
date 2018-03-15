@@ -13,7 +13,7 @@ Completed User Story Categories
 #### TODO
 | **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
 |:---:|:---:|:---:|:---:|
-| Part 5 | 4 | [Searching](Use-Cases%3A-Searching), [Geolocation](Use-Cases%3A-Geolocation-and-Maps), [Task Bidding Notifications](Use-Cases%3A-Task-Bidding)  | Mar. 22 |
+| Part 5 | 4 | [Searching](Use-Cases%3A-Searching), [Geolocation](Use-Cases%3A-Geolocation-and-Maps), [Task Bidding Notifications](Use-Cases%3A-Task-Bidding), Offline Behaviour  | Mar. 22 |
 | Part 5 | 5 | "Wow" Factor | Mar. 29 |
 | Part 5 | 6 | User Interface Overhaul | Apr. 05 |
 
