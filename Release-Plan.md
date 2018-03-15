@@ -1,15 +1,16 @@
 ### Revised Release Plan 
 
 Completed User Story Categories
-* [Task Basics](Use-Cases%3A-Task-Basics)
-* [Task Details](Use-Cases%3A-Task-Details)
-* [User Profile](Use-Cases%3A-User-Profile)
-* [Task Bidding](Use-Cases%3A-Task-Bidding) - Except Notifications
-* Elastic Search
-* [Task Assignment](Use-Cases%3A-Task-Assigned)
-* [Photographs](Use-Cases%3A-Photographs)
-* [Task Done](Use-Cases%3A-Task-Done)
+    * [Task Basics](Use-Cases%3A-Task-Basics)
+    * [Task Details](Use-Cases%3A-Task-Details)
+    * [User Profile](Use-Cases%3A-User-Profile)
+    * [Task Bidding](Use-Cases%3A-Task-Bidding) - Except Notifications
+    * Elastic Search
+    * [Task Assignment](Use-Cases%3A-Task-Assigned)
+    * [Task Done](Use-Cases%3A-Task-Done)
+    * [Photographs](Use-Cases%3A-Photographs)
 
+#### TODO
 | **Project Part** | **Week** | **Modules to Complete** | **Internal Deadline** |
 |:---:|:---:|:---:|:---:|
 | Part 5 | 4 | [Searching](Use-Cases%3A-Searching), [Geolocation](Use-Cases%3A-Geolocation-and-Maps), [Task Bidding Notifications](Use-Cases%3A-Task-Bidding)  | Mar. 22 |
