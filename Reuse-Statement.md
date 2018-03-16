@@ -10,3 +10,4 @@ All code has been taken from [Stackoverflow](https://stackoverflow.com) and thus
 
 JEST DROID
 Elasticsearch
+stack after 2016 - MIT
