@@ -1,4 +1,4 @@
-#### Stackoverflow Citations
+### Stackoverflow Citations
 
 All code has been taken from [Stackoverflow](https://stackoverflow.com) and thus is public domain. E.g., all code has been approved for reuse. Please be aware, all Stackoverflow code posted on or after Feb. 1, 2016 is licensed under [MIT](https://opensource.org/licenses/MIT). You can read about this change [here](https://meta.stackexchange.com/questions/271080/the-mit-license-clarity-on-using-code-on-stack-overflow-and-stack-exchange).
 
@@ -10,7 +10,7 @@ The following table highlights any citations made within this application's code
 | EditProfileActivity.java | 156-169 | Jean-Charles | https://stackoverflow.com/questions/7607260/check-non-numeric-characters-in-string | Mar. 5, 2018 | MIT |
 | AddEditTaskActivity.java | 303-350 | Denis | https://stackoverflow.com/questions/8543449/how-to-use-the-textwatcher-class-in-android | Mar. 6, 2018 | MIT |
 
-#### Jest API Licensing 
+### Jest API Licensing 
 
 Copyright 2013 www.searchly.com
 
