@@ -43,7 +43,7 @@ Welcome to the CDProjektBlue wiki!
 4. Test Cases:
      * [Unit Tests]()
      * [Intent Tests]()
-     * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso
+     * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso. Thus, intent tests could not be preformed for Photograph related use cases
 
 5. [Object Oriented Design (UML)](UML)
 
