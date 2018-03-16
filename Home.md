@@ -27,3 +27,7 @@ Welcome to the CDProjektBlue wiki!
 
 
 ### Part 4
+
+1. Regarding mentor feedback:
+     * Model classes have been highlighted in UML
+     * Composition association has been resolved in UML between Bid and User class (changed to aggregation)
