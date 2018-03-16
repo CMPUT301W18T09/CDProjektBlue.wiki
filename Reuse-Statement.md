@@ -1,6 +1,8 @@
 #### Stackoverflow Citations
 
-All code has been taken from [Stackoverflow](https://stackoverflow.com) and thus is public domain. E.g., all code has been approved for reuse. The following table highlights any citations made within this application's code. Please be aware, all Stackoverflow code posted on or after 2016 is licensed under [MIT]().
+All code has been taken from [Stackoverflow](https://stackoverflow.com) and thus is public domain. E.g., all code has been approved for reuse. Please be aware, all Stackoverflow code posted on or after Feb. 1, 2016 is licensed under [MIT](https://opensource.org/licenses/MIT). You can read about this change [here](https://meta.stackexchange.com/questions/271080/the-mit-license-clarity-on-using-code-on-stack-overflow-and-stack-exchange).
+
+The following table highlights any citations made within this application's code.
 
 | **File Name** | **Lines** | **From (User)** | **URL** | **Date** | **License** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
