@@ -31,3 +31,21 @@ Welcome to the CDProjektBlue wiki!
 1. Regarding mentor feedback:
      * Model classes have been highlighted in UML
      * Composition association has been resolved in UML between Bid and User class (changed to aggregation)
+
+2. Code base:
+     * More than half of requirements implemented
+     * Limit/error/boundary checking exists for user input parameters 
+     * Has server connectivity
+     * Error checking (try/catch) exists for all server calls
+     
+3. [Code documentation (JavaDoc)]()
+
+4. Test Cases:
+     * [Unit Tests]()
+     * [Intent Tests]()
+
+5. [Object Oriented Design (UML)](UML)
+
+6. [Revised Release Plan](Release-Plan#Revised-Release-Plan)
+
+7. [Reuse Statement](Reuse-Statement)
