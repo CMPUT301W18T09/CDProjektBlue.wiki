@@ -9,6 +9,7 @@ The following table highlights any citations made within this application's code
 | CreateAccountActivity.java | 160-173 | Jean-Charles | https://stackoverflow.com/questions/7607260/check-non-numeric-characters-in-string | Mar. 5, 2018 | MIT |
 | EditProfileActivity.java | 156-169 | Jean-Charles | https://stackoverflow.com/questions/7607260/check-non-numeric-characters-in-string | Mar. 5, 2018 | MIT |
 | AddEditTaskActivity.java | 303-350 | Denis | https://stackoverflow.com/questions/8543449/how-to-use-the-textwatcher-class-in-android | Mar. 6, 2018 | MIT |
+| UserProfileTest.java | 81-87 | Mahmoud Abou-Eita | https://stackoverflow.com/questions/23053593/correct-way-to-open-navigationdrawer-and-select-items-in-robotium | Mar. 17, 2018 | MIT |
 
 ### Jest API Licensing 
 
