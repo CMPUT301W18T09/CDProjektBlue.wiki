@@ -41,8 +41,8 @@ Welcome to the CDProjektBlue wiki!
 3. [Code documentation (JavaDoc)]()
 
 4. Test Cases:
-     * [Unit Tests]()
-     * [Intent Tests]()
+     * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+     * [Intent Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
      * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso. Thus, intent tests could not be preformed for Photograph related use cases
 
 5. [Object Oriented Design (UML)](UML)
