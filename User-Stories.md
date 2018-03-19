@@ -1,45 +1,45 @@
 ## Task Basics &#9989;
 
-US 01.01.01 &#9989;
+US 01.01.01 
 <br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
-US 01.01.02 &#9989;
+US 01.01.02 
 <br>As a task requester, I want the maximum length of the task title to be at least 30 characters.
 
-US 01.01.03 &#9989;
+US 01.01.03 
 <br>As a task requester, I want the maximum length of the task description to be at least 300 characters.
 
-US 01.02.01 &#9989;
+US 01.02.01 
 <br>As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-US 01.03.01 &#9989;
+US 01.03.01 
 <br>As a task requester, I want to edit the details for any one of my tasks.
 
-US 01.04.01 &#9989;
+US 01.04.01 
 <br>As a task requester, I want to delete a task of mine.
 
 ## Task Details &#9989;
 
-US 02.01.01 &#9989;
+US 02.01.01 
 <br>As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).
 
-US 02.02.01 &#9989;
+US 02.02.01
 <br>As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
 
 Bidded means at least one provider bidded on the task.
 
 ## User Profile &#9989;
 
-US 03.01.01 &#9989;
+US 03.01.01 
 <br>As a user, I want a profile with a unique username and my contact information.
 
-US 03.02.01 &#9989;
+US 03.02.01 
 <br>As a user, I want to edit the contact information in my profile.
 
-US 03.03.01 &#9989;
+US 03.03.01 
 <br>As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
-## Searching
+## Searching &#9989;
 
 US 04.01.01
 <br>As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.
@@ -72,18 +72,18 @@ US 05.07.01 &#9989;
 
 ## Task Assigned &#9989;
 
-US 06.01.01 &#9989;
+US 06.01.01 
 <br>As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
 
-US 06.02.01 &#9989;
+US 06.02.01 
 <br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.
 
 ## Task Done &#9989;
 
-US 07.01.01 &#9989;
+US 07.01.01 
 <br>As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-US 07.02.01 &#9989;
+US 07.02.01 
 <br>As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
 ## Offline behavior
@@ -93,13 +93,13 @@ US 08.01.01
 
 ## Photographs &#9989;
 
-US 09.01.01 &#9989;
+US 09.01.01 
 <br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
 
-US 09.02.01 &#9989;
+US 09.02.01 
 <br>As a task requester or provider, I want to view any attached photograph for a task.
 
-US 09.03.01 &#9989;
+US 09.03.01 
 <br>As a system admin, I want each photograph to be under 65536 bytes in size.
 
 ## Geolocation and Maps
