@@ -38,7 +38,7 @@ Welcome to the CDProjektBlue wiki!
      * Has server connectivity
      * Error checking (try/catch) exists for all server calls
      
-3. [Code documentation (JavaDoc)](http://index.html)
+3. [Code documentation (JavaDoc)](file://index.html)
 
 4. Test Cases:
      * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
