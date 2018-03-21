@@ -86,7 +86,7 @@ US 07.01.01
 US 07.02.01 
 <br>As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
 
-## Offline behavior
+## Offline behaviour &#9989;
 
 US 08.01.01 
 <br>As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
