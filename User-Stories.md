@@ -70,7 +70,7 @@ US 05.06.01
 US 05.07.01 
 <br>As a task requester, I want to decline a bid on one of my tasks.
 
-## Task Assigned 
+## Task Assigned &#9989;
 
 US 06.01.01 
 <br>As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.
