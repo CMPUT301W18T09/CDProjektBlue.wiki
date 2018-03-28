@@ -51,3 +51,21 @@ Welcome to the CDProjektBlue wiki!
 6. [Revised Release Plan](Release-Plan#Revised-Release-Plan)
 
 7. [Reuse Statement](Reuse-Statement)
+
+### Part 5
+
+TODO:
+     * **Finish Geolocation**
+     * **Finish Reviews**
+     * TA Feedback
+     * Intent Tests: Geolocation, Searching, Revisions Where Necessary 
+     * Requirements Specification: Revise Use Cases
+     * Promotional Video
+     * Code Documentation / Complete Javadoc 
+     * Complete UML
+     * Final Release Plan / Future "Plans"
+     * Passwords?
+     * Messaging?
+
+DONE:
+     * Unit Tests for Model Classes
