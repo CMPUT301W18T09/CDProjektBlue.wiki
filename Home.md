@@ -55,6 +55,7 @@ Welcome to the CDProjektBlue wiki!
 ### Part 5
 
 TODO:
+
      * **Finish Geolocation**
      * **Finish Reviews**
      * TA Feedback
@@ -68,4 +69,5 @@ TODO:
      * Messaging?
 
 DONE:
+
      * Unit Tests for Model Classes
