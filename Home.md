@@ -57,17 +57,11 @@ Welcome to the CDProjektBlue wiki!
 TODO:
 
      * **Finish Geolocation**
-     * **Finish Reviews**
-     * TA Feedback
      * Intent Tests: Geolocation, Searching, Revisions Where Necessary 
      * Requirements Specification: Revise Use Cases
      * Promotional Video
      * Code Documentation / Complete Javadoc 
      * Complete UML
      * Final Release Plan / Future "Plans"
-     * Passwords?
-     * Messaging?
 
-DONE:
 
-     * Unit Tests for Model Classes
