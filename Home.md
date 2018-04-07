@@ -66,7 +66,7 @@ Welcome to the CDProjektBlue wiki!
     * Code is in coordination with the textual use cases provided in the wiki
 
 3. Code Documentation:
-    * Javadoc exists for model classes (Task, Review, Bid, User) and some other classes
+    * [Javadoc](http://htmlpreview.github.com/?https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Javadoc/index.html) exists for model classes (Task, Review, Bid, User) and some other classes
     * Code comments exist throughout 
 
 4. Test Cases: 
@@ -109,4 +109,3 @@ TODO:
      * Code Documentation / Complete Javadoc 
      * Complete UML
      * Final Release Plan / Future "Plans"
-
