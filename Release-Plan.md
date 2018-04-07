@@ -12,7 +12,7 @@ At this point, the application is completed and all of the following requirement
   * [Geolocation](Use-Cases%3A-Geolocation-and-Maps)
   * [Searching](Use-Cases%3A-Searching)
   * Offline Behaviour
-  * [Reviews]()
+  * [Reviews](Use-Cases%3A-Reviews)
 
 With that in mind, there is no "structured" (formatted in a table) release plan to provide, as is seen below for older release plans. Instead, we provide here some ideas for **future** planning.
 
