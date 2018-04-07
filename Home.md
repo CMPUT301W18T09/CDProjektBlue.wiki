@@ -54,6 +54,8 @@ Welcome to the CDProjektBlue wiki!
 
 ### Part 5
 
+Please note that some of the link below direct you to the "Final" branch of the repository and *not* master.
+
 1. Regarding Mentor Feedback:
     * The User Interface has been overhauled to provide a better experience for the user
     * Connectivity issues have been addressed 
@@ -66,12 +68,12 @@ Welcome to the CDProjektBlue wiki!
     * Code is in coordination with the textual use cases provided in the wiki
 
 3. Code Documentation:
-    * [Javadoc](http://htmlpreview.github.com/?https://github.com/CMPUT301W18T09/CDProjektBlue/blob/master/doc/Javadoc/index.html) exists for model classes (Task, Review, Bid, User) and some other classes
+    * [Javadoc](http://htmlpreview.github.com/?https://github.com/CMPUT301W18T09/CDProjektBlue/blob/Final/doc/Javadoc/index.html) exists for model classes (Task, Review, Bid, User) and some other classes
     * Code comments exist throughout 
 
 4. Test Cases: 
-    * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
-    * [Intent Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+    * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/Final/app/src/androidTest/java/cmput301w18t09/orbid)
+    * [Intent Tests](/CMPUT301W18T09/CDProjektBlue/tree/Final/app/src/androidTest/java/cmput301w18t09/orbid)
     * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso. Thus, intent tests could not be preformed for Photograph related use cases. Moreover, we could not establish a way to provide a "mock" photo so photo viewing could not be performed as an intent test
     * Note: Because specifying a location for a task involves manipulating the map API, the use case for choosing a location is not supported as an intent test. Dr. Wong has stated in the discussion forum that we need not perform an intent test that operates the map API, and so this was intentionally left out.
     * Note: if the emulator your run the intent tests on does not have updated Google Play Services, then a dialog box suggesting an update (created by the device, not our app) may override the current view on the screen, causing intent tests to fail since the underlying views cannot be accessed. If the dialog appears on your emulator, click outside the dialog box to dismiss it and have the tests continue to completion.
