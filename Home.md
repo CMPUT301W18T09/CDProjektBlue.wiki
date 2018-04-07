@@ -103,9 +103,8 @@ Welcome to the CDProjektBlue wiki!
 TODO:
 
      * **Finish Geolocation**
-     * Intent Tests: Geolocation, Searching, Revisions Where Necessary 
+     * Intent Tests: Geolocation, Searching, Reviews, Revisions Where Necessary 
      * Requirements Specification: Revise Use Cases
      * Promotional Video
      * Code Documentation / Complete Javadoc 
      * Complete UML
-     * Final Release Plan / Future "Plans"
