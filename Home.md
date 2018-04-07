@@ -31,7 +31,6 @@ Welcome to the CDProjektBlue wiki!
 1. Regarding mentor feedback:
      * Model classes have been highlighted in UML
      * Composition association has been resolved in UML between Bid and User class (changed to aggregation)
-     * Some feedback was provided to improve the intent tests by separating the use cases for each intent test, instead of grouping the use cases into one test. Since this feedback was provided with little time to revise the **existing** tests, the **new** tests feature this separation. Moreover, the existing tests were marked as "Excellent" and so it did not seem fitting to revise them. 
 
 2. Code base:
      * More than half of requirements implemented
@@ -58,6 +57,7 @@ Welcome to the CDProjektBlue wiki!
 1. Regarding Mentor Feedback:
     * The User Interface has been overhauled to provide a better experience for the user
     * Connectivity issues have been addressed 
+    * Some feedback was provided to improve the intent tests by separating the use cases for each intent test, instead of grouping the use cases into one test. Since this feedback was provided with little time to revise the **existing** tests, the **new** tests feature this separation. Moreover, the existing tests were marked as "Excellent" and so it did not seem fitting to revise them. 
 
 2. Code Base:
     * All requirements implemented
