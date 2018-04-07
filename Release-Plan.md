@@ -10,7 +10,7 @@ At this point, the application is completed and all of the following requirement
   * [Task Done](Use-Cases%3A-Task-Done)
   * [Photographs](Use-Cases%3A-Photographs)
   * [Geolocation](Use-Cases%3A-Geolocation-and-Maps)
-  * [Searching](Use-Cases%3A-Searching
+  * [Searching](Use-Cases%3A-Searching)
   * Offline Behaviour
   * [Reviews]()
 
