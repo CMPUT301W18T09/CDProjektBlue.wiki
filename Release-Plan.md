@@ -28,9 +28,14 @@ This would allow users to conveniently integrate their banking accounts to provi
 
 The app could be improved further by also expanding to multiple platforms. For instance, we could write web applications or desktop applications for windows. Likewise, an iOS version could be created. By doing this, we would reach a broader range of individuals, increasing the number of people who use the app.
 
-#### Groups
+#### Task Provider Groups
 
 Groupings could be added for providers. This way, a "Group Manager" could manage a number of Task Providers and assign tasks to them. This would increase productivity and overall organization for businesses who operate through the application. For instance, if a plumbing company often uses the app, their tasks could be organized, scheduled, and assigned to employees through the app.
+
+
+#### Task Categories 
+
+A way to increase the organization of the tasks put onto the app is to have pre-defined categories. In this way, users could increase the quality of their search results by searching or filtering tasks by categories. For example, all trades type tasks (plumbing, woodworking) could be categorized together. Likewise, all tasks involving animals/pets could be categorized.
 
 
 <br>
