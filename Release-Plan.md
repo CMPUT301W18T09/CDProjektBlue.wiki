@@ -20,7 +20,7 @@ With that in mind, there is no "structured" (formatted in a table) release plan 
 
 This would allow users to communicate over the application, potentially improving user information security. For instance, users then would not be required to provide their e-mail or phone numbers for others to see. Instead, they could use the messaging system to talk with other requesters/providers to coordinate meeting times or payments.
 
-####Payment System
+#### Payment System
 
 This would allow users to conveniently integrate their banking accounts to provide secure payments. Moreover, payments could be set up prior to completing a task. This way, providers would not fear potentially not receiving a payment from he requester. As well, it would provide users with a way to log their transactions with other individuals using the app.
 
