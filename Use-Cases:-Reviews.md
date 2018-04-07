@@ -2,7 +2,7 @@ PLEASE NOTE: User Stories are not linked as artifacts. The mentor (TA) has state
 
 ### AddReview
 
-| **Use Case Number** | **UC 13.02.01** |
+| **Use Case Number** | **UC 13.01.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester, Task Provider |
 | **Goal** | Requester or Provider review a Provider or Requester, respectively |
@@ -18,7 +18,7 @@ PLEASE NOTE: User Stories are not linked as artifacts. The mentor (TA) has state
 
 ### AddReview
 
-| **Use Case Number** | **UC 13.01.01** |
+| **Use Case Number** | **UC 13.02.01** |
 | :-------------: |:-------------:|
 | **Participating Actors** | Task Requester or Task Provider |
 | **Goal** | Requester or Provider review a Provider or Requester, respectively |
