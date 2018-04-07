@@ -1,4 +1,27 @@
-### Revised Release Plan 
+### Completed Release Plan / Future Planning
+
+At this point, the application is completed and all of the following requirements have been implemented:
+  * [Task Basics](Use-Cases%3A-Task-Basics)
+  * [Task Details](Use-Cases%3A-Task-Details)
+  * [User Profile](Use-Cases%3A-User-Profile)
+  * [Task Bidding](Use-Cases%3A-Task-Bidding)
+  * Elastic Search
+  * [Task Assignment](Use-Cases%3A-Task-Assigned)
+  * [Task Done](Use-Cases%3A-Task-Done)
+  * [Photographs](Use-Cases%3A-Photographs)
+  * [Geolocation](Use-Cases%3A-Geolocation-and-Maps)
+  * [Searching](Use-Cases%3A-Searching
+  * Offline Behaviour
+  * [Reviews]()
+
+With that in mind, there is no "structured" (formatted in a table) release plan to provide, as is seen below for older release plans. Instead, we provide here some ideas for **future** planning.
+
+Messaging system: this would allow users to communicate over the application, potentially improving user information security. For instance, users then would not be required to provide their e-mail or phone numbers for others to see. Instead, they could use the messaging system to talk with other requesters/providers to coordinate meeting times or payments.
+
+Payment System: this would allow users to conveniently integrate their banking accounts to provide secure payments. Moreover, payments could be set up prior to completing a task. This way, providers would not fear potentially not receiving a payment from he requester. As well, it would provide users with a way to log their transactions with other individuals using the app.
+
+
+### Revised Release Plan (OLD)
 
 Completed User Story Categories
   * [Task Basics](Use-Cases%3A-Task-Basics)
