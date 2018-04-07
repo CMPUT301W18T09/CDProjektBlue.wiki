@@ -78,6 +78,7 @@ Welcome to the CDProjektBlue wiki!
 
 5. Requirement Specifications:
     * You will find that the requirements are numbered and have explicit mapping to user stories. As well, the "Wow" factor has been documented and all requirements have been implemented in code in coordination with their use cases.
+    * [User Stories](User-Stories)
     * [Requirements](Release-Plan#requirements)
     * [Task Basics](Use-Cases%3A-Task-Basics)
     * [Task Details](Use-Cases%3A-Task-Details)
