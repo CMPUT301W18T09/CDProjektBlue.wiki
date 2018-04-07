@@ -31,6 +31,7 @@ Welcome to the CDProjektBlue wiki!
 1. Regarding mentor feedback:
      * Model classes have been highlighted in UML
      * Composition association has been resolved in UML between Bid and User class (changed to aggregation)
+     * Some feedback was provided to improve the intent tests by separating the use cases for each intent test, instead of grouping the use cases into one test. Since this feedback was provided with little time to revise the **existing** tests, the **new** tests feature this separation. Moreover, the existing tests were marked as "Excellent" and so it did not seem fitting to revise them. 
 
 2. Code base:
      * More than half of requirements implemented
@@ -54,6 +55,50 @@ Welcome to the CDProjektBlue wiki!
 
 ### Part 5
 
+1. Regarding Mentor Feedback:
+    * The User Interface has been overhauled to provide a better experience for the user
+    * Connectivity issues have been addressed 
+
+2. Code Base:
+    * All requirements implemented
+    * Complete connectivity to the server
+    * Limit/error checking exists throughout the code for boundaries and exceptions
+    * Code is in coordination with the textual use cases provided in the wiki
+
+3. Code Documentation:
+    * Javadoc exists for model classes (Task, Review, Bid, User) and some other classes
+    * Code comments exist throughout 
+
+4. Test Cases: 
+    * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+    * [Intent Tests](/CMPUT301W18T09/CDProjektBlue/tree/master/app/src/androidTest/java/cmput301w18t09/orbid)
+    * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso. Thus, intent tests could not be preformed for Photograph related use cases. Moreover, we could not establish a way to provide a "mock" photo so photo viewing could not be performed as an intent test
+    * Note: Because specifying a location for a task involves manipulating the map API, the use case for choosing a location is not supported as an intent test. Dr. Wong has stated in the discussion forum that we need not perform an intent test that operates the map API, and so this was intentionally left out.
+    * Note: if the emulator your run the intent tests on does not have updated Google Play Services, then a dialog box suggesting an update (created by the device, not our app) may override the current view on the screen, causing intent tests to fail since the underlying views cannot be accessed. If the dialog appears on your emulator, click outside the dialog box to dismiss it and have the tests continue to completion.
+
+5. Requirement Specifications:
+    * You will find that the requirements are numbered and have explicit mapping to user stories. As well, the "Wow" factor has been documented and all requirements have been implemented in code in coordination with their use cases.
+    * [Requirements](Release-Plan#requirements)
+    * [Task Basics](Use-Cases%3A-Task-Basics)
+    * [Task Details](Use-Cases%3A-Task-Details)
+    * [User Profile](Use-Cases%3A-User-Profile)
+    * [Task Bidding](Use-Cases%3A-Task-Bidding)
+    * [Searching](Use-Cases%3A-Searching)
+    * [Task Assignment](Use-Cases%3A-Task-Assigned)
+    * [Task Done](Use-Cases%3A-Task-Done)
+    * [Photographs](Use-Cases%3A-Photographs)
+    * [Geolocation](Use-Cases%3A-Geolocation-and-Maps)
+    * [Reviews](Use-Cases%3A-Reviews) (An explanation can be found in the "Wow" Factor page
+
+6. [Object Oriented Design (UML)](UML)
+
+7. [Final/Future Release Plan](Release-Plan)
+    * Please note, this does not contain a schedule like previous release plans as all work has now been completed. Instead, we provide a small section about potential and future improvements to the application.
+
+8. [Reuse Statement](Reuse-Statement)
+
+9. [Video Demo]()
+
 TODO:
 
      * **Finish Geolocation**
@@ -63,5 +108,4 @@ TODO:
      * Code Documentation / Complete Javadoc 
      * Complete UML
      * Final Release Plan / Future "Plans"
-
 
