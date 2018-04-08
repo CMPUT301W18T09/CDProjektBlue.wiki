@@ -59,7 +59,6 @@ Please note that some of the link below direct you to the "Final" branch of the 
 1. Regarding Mentor Feedback:
     * The User Interface has been overhauled to provide a better experience for the user
     * Connectivity issues have been addressed 
-    * Some feedback was provided to improve the intent tests by separating the use cases for each intent test, instead of grouping the use cases into one test. Since this feedback was provided with little time to revise the **existing** tests, the **new** tests feature this separation. Moreover, the existing tests were marked as "Excellent" and so it did not seem fitting to revise them. 
 
 2. Code Base:
     * All requirements implemented
