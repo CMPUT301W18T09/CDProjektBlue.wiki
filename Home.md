@@ -103,6 +103,6 @@ Please note that some of the link below direct you to the "Final" branch of the 
 
 TODO:
 
-     * Intent Tests: Geolocation,  Revisions Where Necessary 
+     * Intent Tests:  User Profiles, Task Basics, Task Details
      * Promotional Video
      * Complete UML
