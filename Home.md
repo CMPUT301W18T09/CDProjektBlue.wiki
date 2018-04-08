@@ -78,7 +78,7 @@ Please note that some of the link below direct you to the "Final" branch of the 
     * Note: if the emulator your run the intent tests on does not have updated Google Play Services, then a dialog box suggesting an update (created by the device, not our app) may override the current view on the screen, causing intent tests to fail since the underlying views cannot be accessed. If the dialog appears on your emulator, click outside the dialog box to dismiss it and have the tests continue to completion.
 
 5. Requirement Specifications:
-    * You will find that the requirements are numbered and have explicit mapping to user stories. As well, the "Wow" factor has been documented and all requirements have been implemented in code in coordination with their use cases.
+    * You will find that the requirements are numbered and have explicit mapping to user stories. As well, the ["Wow" factor]("Wow"-Factor) has been documented and all requirements have been implemented in code in coordination with their use cases.
     * [User Stories](User-Stories)
     * [Requirements](Release-Plan#requirements)
     * [Task Basics](Use-Cases%3A-Task-Basics)
