@@ -91,7 +91,7 @@ Please note that some of the link below direct you to the "Final" branch of the 
     * [Task Done](Use-Cases%3A-Task-Done)
     * [Photographs](Use-Cases%3A-Photographs)
     * [Geolocation](Use-Cases%3A-Geolocation-and-Maps)
-    * [Reviews](Use-Cases%3A-Reviews) (An explanation can be found in the "Wow" Factor page
+    * [Reviews](Use-Cases%3A-Reviews) (An explanation can be found in the ["Wow" Factor]("Wow"-Factor) page
 
 6. [Object Oriented Design (UML)](UML)
 
@@ -104,9 +104,6 @@ Please note that some of the link below direct you to the "Final" branch of the 
 
 TODO:
 
-     * **Finish Geolocation**
-     * Intent Tests: Geolocation, Searching, Reviews, Revisions Where Necessary 
-     * Requirements Specification: Revise Use Cases
+     * Intent Tests: Geolocation,  Revisions Where Necessary 
      * Promotional Video
-     * Code Documentation / Complete Javadoc 
      * Complete UML
