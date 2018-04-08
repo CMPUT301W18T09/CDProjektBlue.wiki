@@ -73,9 +73,9 @@ Please note that some of the link below direct you to the "Final" branch of the 
 4. Test Cases: 
     * [Unit Tests](/CMPUT301W18T09/CDProjektBlue/tree/Final/app/src/androidTest/java/cmput301w18t09/orbid)
     * [Intent Tests](/CMPUT301W18T09/CDProjektBlue/tree/Final/app/src/androidTest/java/cmput301w18t09/orbid)
+    * You will notice that all geolocation use cases are supported by our intent tests :)
     * Note: could not find any documentation supporting access outside of application with *only* Robotium or Espresso. Thus, intent tests could not be preformed for Photograph related use cases. Moreover, we could not establish a way to provide a "mock" photo so photo viewing could not be performed as an intent test
-    * Note: Because specifying a location for a task involves manipulating the map API, the use case for choosing a location is not supported as an intent test. Dr. Wong has stated in the discussion forum that we need not perform an intent test that operates the map API, and so this was intentionally left out.
-    * Note: if the emulator your run the intent tests on does not have updated Google Play Services, then a dialog box suggesting an update (created by the device, not our app) may override the current view on the screen, causing intent tests to fail since the underlying views cannot be accessed. If the dialog appears on your emulator, click outside the dialog box to dismiss it and have the tests continue to completion.
+    * Note: if the emulator your run the intent tests on does not have updated Google Play Services, then a dialog box suggesting an update (created by the device, not our app) may override the current view on the screen, causing intent tests to fail since the underlying views cannot be accessed. If the dialog appears on your emulator, click outside the dialog box to dismiss it and have the tests continue to completion. For example, an emulator (like Nexus 5X API 26) with *Google Play Store* and *Google Play package* would work for intent testing our application.
 
 5. Requirement Specifications:
     * You will find that the requirements are numbered and have explicit mapping to user stories. As well, the ["Wow" factor]("Wow"-Factor) has been documented and all requirements have been implemented in code in coordination with their use cases.
