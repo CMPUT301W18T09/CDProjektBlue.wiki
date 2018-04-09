@@ -100,3 +100,4 @@ Please note that some of the link below direct you to the "Final" branch of the 
 8. [Reuse Statement](Reuse-Statement)
 
 9. [Video Demo](https://www.youtube.com/watch?v=rqD6FyOW4rY)
+    * The video covers the key points of the application: Adding and editing task (including specifying the location of a task), finding (searching) tasks, making bids on tasks, accepting task bids, fulfilling requests, and examining user reviews/ratings. It is also shown that photographs are available in the application.
