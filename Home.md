@@ -99,10 +99,4 @@ Please note that some of the link below direct you to the "Final" branch of the 
 
 8. [Reuse Statement](Reuse-Statement)
 
-9. [Video Demo]()
-
-TODO:
-
-     * Intent Tests:  User Profiles, Task Basics, Task Details
-     * Promotional Video
-     * Complete UML
+9. [Video Demo](https://www.youtube.com/watch?v=rqD6FyOW4rY)
