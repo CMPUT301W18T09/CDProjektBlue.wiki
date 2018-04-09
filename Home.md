@@ -99,5 +99,12 @@ Please note that some of the link below direct you to the "Final" branch of the 
 
 8. [Reuse Statement](Reuse-Statement)
 
-9. [Video Demo](https://www.youtube.com/watch?v=rqD6FyOW4rY)
-    * The video covers the key points of the application: Adding and editing task (including specifying the location of a task), finding (searching) tasks, making bids on tasks, accepting task bids, fulfilling requests, and examining user reviews/ratings. It is also shown that photographs are available in the application.
+9. [Video Demo](https://www.youtube.com/watch?v=rqD6FyOW4rY) The video covers the following **key points** of the application:
+    * Adding and editing tasks, including specifying the *location* of a task and viewing photographs (Task Basics, Geolocation, Photographs)
+    * Finding tasks (Searching, Task Details)
+    * Making bids on tasks and accepting task bids (Task Bidding)
+    * Fulfilling requests (Task Assigned, Task Done)
+    * Examining user reviews/ratings ("Wow" Factor)
+    * Although it was not explicitly stated that offline behaviour is a component, we left that as such because we did not feel it was a *key point* of the application, but rather supplementary to the application, and was more a "quality of life" improvement for the users. E.g., perhaps the user loses connection momentarily while adding a task, they need not know the offline functionality is working behind the scenes. Instead, we chose to cover the **most important Use Cases** with either audio explanation or direct use of the application through video capture. Likewise, 
+    * The video leaves out the technical information by not mundanely iterating through each minuscule feature of the app. It instead provides an engaging way to intrigue a **potential customer** by *combining* app usage and live acting to keep the video interesting and maintain the viewers attention. For instance, a customer cares more about the general functionality of the app, and not necessarily how to navigate the menus.
+    *  Most importantly, the video demo conveys the general purpose of the application and provides reasons for why someone might use it. 
