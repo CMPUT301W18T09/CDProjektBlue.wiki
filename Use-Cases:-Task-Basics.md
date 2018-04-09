@@ -37,7 +37,7 @@
 | :-------------: |:-------------:|
 | **Participating Actors** | Task requester |
 | **Goal** | Task requester views a list of all of their requested tasks |
-| **Trigger** | Task requester chooses the My Requests option |
+| **Trigger** | Task requester chooses the My Listings option |
 | **Precondition** | Task Requester wants to view their requested tasks |
 | **Postcondtion** | List of tasks is shown to task requester |
 | **Basic Flow 1** | System shows the list of all tasks that belong to the task requester |
