@@ -102,7 +102,7 @@ US 09.02.01
 US 09.03.01 
 <br>As a system admin, I want each photograph to be under 65536 bytes in size.
 
-## Geolocation and Maps
+## Geolocation and Maps &#9989;
 
 US 10.01.01
 <br>As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
